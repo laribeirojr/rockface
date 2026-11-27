@@ -155,7 +155,9 @@
     "terra_sites",
     "terra_files",
     "terra_spt",
-    "terra_calc"
+    "terra_calc",
+    "terra_rock",
+    "terra_televiewer"
    ]
   },
   {
