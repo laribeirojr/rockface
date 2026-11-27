@@ -43,7 +43,14 @@ de los puntos contados muestra la composición de la lámina. Los conteos comple
 
 ### Moverse
 
-* Haga clic en un punto del mapa para ir a él; **Ir al punto…** por su número.
+* Haga clic en un punto del mapa para ir a él (se toma el punto más cercano al ratón, de modo que los vecinos del
+  punto actual se pulsan tan fácilmente como cualquier otro); **Ir al punto…** por su número.
+* **Varios puntos a la vez** (1.2.1): mantenga **Mayús** y arrastre sobre el mapa, o active **Seleccionar región** y
+  arrastre, para seleccionar todos los puntos dentro del rectángulo; **Ctrl+clic** (**⌘+clic** en Mac) añade o quita
+  un punto. Luego elija la línea y pulse **Contar** (o su tecla de atajo, o doble clic en la línea): todos los puntos
+  seleccionados se cuentan como esa línea de una vez. **Descontar** los vacía; **Esc** o **Quitar selección**
+  deshace la selección. Úselo en una zona del mismo grano o del mismo cemento, ya reconocida.
+  Desde un script: `s = d.count; s.assign_many(s.points_in(x0, y0, x1, y1), uid)`.
 * **Ajustar**, **Acercar**, **Alejar**, la rueda del ratón; **Solo el mapa** oculta el panel.
 * El recorrido seguido, el punto actual y la posición de la platina se dibujan en el mapa, con los puntos contados en
   el color de su línea.

@@ -43,7 +43,14 @@ a composição da lâmina. As contagens preenchem a coluna Pontos da composiçã
 
 ### Navegar
 
-* Clique num ponto do mapa para ir até ele; **Ir ao ponto…** pelo número.
+* Clique num ponto do mapa para ir até ele (vale o ponto mais próximo do mouse, então os vizinhos do ponto atual
+  são tão fáceis de clicar quanto qualquer outro); **Ir ao ponto…** pelo número.
+* **Vários pontos de uma vez** (1.2.1): segure **Shift** e arraste sobre o mapa, ou ligue **Selecionar região** e
+  arraste, para selecionar todos os pontos dentro do retângulo; **Ctrl+clique** (**⌘+clique** no Mac) acrescenta ou
+  retira um ponto. Depois escolha a linha e aperte **Contar** (ou a tecla de atalho, ou o duplo clique na linha):
+  todos os pontos selecionados são contados como essa linha de uma vez. **Descontar** os esvazia; **Esc** ou
+  **Limpar seleção** desfaz a seleção. Use numa área do mesmo grão ou do mesmo cimento, já reconhecida.
+  Num script: `s = d.count; s.assign_many(s.points_in(x0, y0, x1, y1), uid)`.
 * **Ajustar**, **Aproximar**, **Afastar**, a roda do mouse; **Só o mapa** esconde o painel.
 * O percurso seguido, o ponto atual e a posição da platina são desenhados no mapa, com os pontos contados na cor da
   sua linha.

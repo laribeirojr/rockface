@@ -44,7 +44,14 @@ counted points shows the composition of the section. The counts fill the Points 
 
 ### Moving around
 
-* Click a point on the map to go to it; **Go to point…** by its number.
+* Click a point on the map to go to it (the nearest point to the mouse is taken, so the neighbours of the
+  current point are as easy to click as any other); **Go to point…** by its number.
+* **Several points at once** (1.2.1): hold **Shift** and drag over the map, or turn on **Select region** and drag,
+  to select every point inside the rectangle; **Ctrl-click** (**⌘-click** on a Mac) adds or removes one point.
+  Then choose the line and press **Count** (or its shortcut key, or double-click the line): all the selected points
+  are counted as that line in one step. **Uncount** clears them; **Esc** or **Clear selection** drops the
+  selection. Use it for a patch of the same grain or of the same cement, which you have already recognised.
+  From a script: `s = d.count; s.assign_many(s.points_in(x0, y0, x1, y1), uid)`.
 * **Fit**, **Zoom in**, **Zoom out**, the mouse wheel; **Only the map** hides the panel.
 * The path followed, the current point and the stage position are drawn on the map, the counted points coloured
   by their line.

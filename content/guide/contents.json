@@ -12,6 +12,7 @@
    "pages": [
     "getting_started",
     "installation",
+    "visual_identity",
     "projects_descriptions",
     "scripting",
     "server",
@@ -138,7 +139,9 @@
     "mc_cores",
     "mc_image_logs",
     "log_editing",
-    "mc_more_tools"
+    "mc_more_tools",
+    "mc_scan_quality",
+    "spectral_profile"
    ]
   },
   {

@@ -119,6 +119,19 @@ selftest`.
   Luego abra la aplicación como siempre. Si macOS aún la rechaza, ejecute también
   `codesign --force --deep --sign - /Applications/RockFace-Suite.app` y ábrala de nuevo. Desde la 1.1.1 los
   instaladores se firman de nuevo después de armarse, y esto ya no hace falta.
+* **macOS: las ventanas se abren pero el teclado no escribe en ellas** (copias de la 1.0.0 a la 1.2.0). Esas
+  compilaciones estaban marcadas como aplicaciones de segundo plano, y macOS nunca las volvía la aplicación activa.
+  Instale la 1.2.1 o posterior. Para reparar una copia instalada, en **Terminal**:
+
+  ```
+  /usr/libexec/PlistBuddy -c "Set :LSBackgroundOnly false" /Applications/RockFace-Suite.app/Contents/Info.plist
+  codesign --force --deep --sign - /Applications/RockFace-Suite.app
+  ```
+
+  luego cierre RockFace y ábralo de nuevo.
+* **Los botones de voz no hacen nada, o "Vosk is not installed"** (copias de la 1.0.0rc6 a la 1.2.0): esos
+  instaladores no traían las bibliotecas de voz. Instale la 1.2.1 o posterior; los modelos de voz descargados se
+  conservan.
 * **Linux: "AppImages require FUSE".** Instale `libfuse2` (Ubuntu 22.04: `sudo apt install libfuse2`; Ubuntu 24.04
   y posteriores: `sudo apt install libfuse2t64`), o ejecute `./…AppImage --appimage-extract-and-run`, o use el
   `.tar.gz`.

@@ -114,6 +114,18 @@ From a terminal: `rockface --version`, `rockface ai info` (the device and the AI
   Then open the app as usual. If macOS still refuses it, run also
   `codesign --force --deep --sign - /Applications/RockFace-Suite.app` and open it again. From 1.1.1 the installers
   are signed again after they are built, and this is no longer needed.
+* **macOS: the windows open but the keyboard does not type in them** (copies of 1.0.0 to 1.2.0). Those builds
+  were marked as background-only apps, so macOS never made them the active app. Install 1.2.1 or later. To repair
+  an installed copy, in **Terminal**:
+
+  ```
+  /usr/libexec/PlistBuddy -c "Set :LSBackgroundOnly false" /Applications/RockFace-Suite.app/Contents/Info.plist
+  codesign --force --deep --sign - /Applications/RockFace-Suite.app
+  ```
+
+  then quit RockFace and open it again.
+* **The voice buttons do nothing, or "Vosk is not installed"** (copies of 1.0.0rc6 to 1.2.0): those installers
+  did not carry the voice libraries. Install 1.2.1 or later; the voice models you downloaded are kept.
 * **Linux: "AppImages require FUSE".** Install `libfuse2` (Ubuntu 22.04: `sudo apt install libfuse2`; Ubuntu 24.04
   and later: `sudo apt install libfuse2t64`), or run `./…AppImage --appimage-extract-and-run`, or use the `.tar.gz`.
 * **Linux: "could not load the Qt platform plugin xcb".** A system library is missing: run `install.sh` of the

@@ -10,8 +10,10 @@ petrógrafo vea lo que se entendió.
 
 ## Antes de empezar
 
-* Instale una vez las bibliotecas de voz: `pip install rockface[voice]` (whisper.cpp, Vosk y la biblioteca del
-  micrófono; todas MIT o Apache-2.0).
+* Las bibliotecas de voz (whisper.cpp, Vosk y la biblioteca del micrófono; todas MIT o Apache-2.0) vienen dentro
+  de los instaladores desde la 1.2.1. Desde el código fuente: `pip install pywhispercpp vosk sounddevice` (en PyPI,
+  `rockface` es otro proyecto). *Modelos de voz…* muestra si cada una está presente. En macOS, la primera escucha
+  pide el micrófono: permítalo (Ajustes del Sistema → Privacidad y seguridad → Micrófono).
 * Abra **Dictar → Modelos de voz…** y descargue:
   * **Whisper base** (142 MB) para dictar descripciones — o *Whisper small* (466 MB) con 8 GB de memoria, o
     *Whisper large-v3 turbo* (547 MB) con una tarjeta NVIDIA RTX y una compilación CUDA de pywhispercpp;
@@ -102,8 +104,9 @@ rf.transcribe("nota.wav", "es")                                      # un archiv
 
 ## Límites y problemas comunes
 
-* **No se encuentra ningún micrófono**: instale `rockface[voice]` (sounddevice trae PortAudio) y revise el
-  dispositivo de entrada del sistema; elíjalo en *Modelos de voz…*.
+* **No se encuentra ningún micrófono**: revise el dispositivo de entrada del sistema y su permiso (en macOS:
+  Ajustes del Sistema → Privacidad y seguridad → Micrófono, RockFace Suite activado) y elíjalo en *Modelos de
+  voz…*. En Linux, PortAudio viene del sistema (`libportaudio2` en Debian y Ubuntu, `portaudio` en Fedora).
 * Whisper base en un procesador antiguo tarda uno o dos segundos por frase; las frases cortas con pausas funcionan
   mejor. Con una tarjeta RTX, *large-v3 turbo* es más rápido y más preciso.
 * El dictado libre entiende los campos de arriba; la composición se cuenta por voz, no se dicta en porcentajes.
