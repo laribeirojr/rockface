@@ -157,7 +157,9 @@
     "terra_spt",
     "terra_calc",
     "terra_rock",
-    "terra_televiewer"
+    "terra_televiewer",
+    "terra_wells",
+    "terra_hydro"
    ]
   },
   {
