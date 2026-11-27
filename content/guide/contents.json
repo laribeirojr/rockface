@@ -145,6 +145,18 @@
    ]
   },
   {
+   "key": "terra",
+   "title": {
+    "en": "RockFace Terra",
+    "pt": "RockFace Terra",
+    "es": "RockFace Terra"
+   },
+   "pages": [
+    "terra_sites",
+    "terra_files"
+   ]
+  },
+  {
    "key": "ai",
    "title": {
     "en": "RockFace AI and Mio",
