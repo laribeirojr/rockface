@@ -169,6 +169,7 @@
     "terra_uncertainty",
     "terra_field",
     "terra_field_phone",
+    "terra_dictation",
     "terra_templates"
    ]
   },
