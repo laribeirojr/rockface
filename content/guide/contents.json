@@ -165,6 +165,8 @@
     "terra_sections",
     "terra_model",
     "terra_earthworks",
+    "terra_field",
+    "terra_field_phone",
     "terra_templates"
    ]
   },
