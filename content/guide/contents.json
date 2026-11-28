@@ -159,7 +159,10 @@
     "terra_rock",
     "terra_televiewer",
     "terra_wells",
-    "terra_hydro"
+    "terra_hydro",
+    "terra_field_tests",
+    "terra_soils",
+    "terra_templates"
    ]
   },
   {
