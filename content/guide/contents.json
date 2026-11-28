@@ -162,6 +162,7 @@
     "terra_hydro",
     "terra_field_tests",
     "terra_soils",
+    "terra_sections",
     "terra_templates"
    ]
   },
