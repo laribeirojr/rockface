@@ -163,6 +163,8 @@
     "terra_field_tests",
     "terra_soils",
     "terra_sections",
+    "terra_model",
+    "terra_earthworks",
     "terra_templates"
    ]
   },
