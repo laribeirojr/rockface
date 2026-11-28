@@ -37,6 +37,11 @@ suyo.
 6. Abra **Documentación y anexos**. Complete el geólogo, la fecha, el equipo, el operador, el tiempo, la
    documentación geológica y las notas, y anexe fotografías y documentos. Luego pulse **Guardar documentación**.
 7. Varios GEF a la vez entran en la obra por **Archivos y copias → GEF (conos y sondeos)…**.
+8. Una base de sondeos SEP3 (el formato de los servicios geológicos alemanes, un archivo de Microsoft Access `.mdb`
+   o `.accdb`) entra en la obra por **Archivos y copias → Base SEP3 (.mdb, .accdb)…**: cada sondeo con su posición,
+   cota, profundidad final y fechas, sus capas (el código de petrografía como material, con sus texturas, y la
+   estratigrafía como unidad; los demás códigos y las subcapas guardados con cada capa) y sus lecturas de agua
+   subterránea. Lo que no pudo leerse (un sistema de coordenadas desconocido, coordenadas Gauss-Krüger) se lista.
 
 ## Opciones
 
@@ -91,11 +96,14 @@ rf.insitu.dissipation(tiempos_s, u_kpa, u0=40.0)
 * Un punto sin nivel de agua calcula u₀ = 0. Escriba la profundidad del agua o lea el nivel.
 * Los sistemas de GEF que no son códigos EPSG (el RD neerlandés, 31000) dejan el punto sin coordenadas. Ubíquelo en
   el mapa o indique su EPSG.
-* Los archivos UNI y GeProDo no se leen, porque sus especificaciones no son públicas. Las tablas SEP3 se leen por la
-  importación de tablas con correspondencia y por sus códigos PETRO.
+* Los archivos UNI y GeProDo no se leen, porque sus especificaciones no son públicas.
+* SEP3: las coordenadas ETRS89 / UTM se ubican; las coordenadas Gauss-Krüger (DHDN) necesitan un cambio de datum y
+  quedan fuera — conviértalas antes a ETRS89 / UTM. Los nombres de campo distintos de los de la documentación SEP3
+  se indican en la correspondencia de `import_sep3` (script). La lectura se comprobó en tablas con la estructura
+  SEP3, aún no en una base de un servicio geológico.
 
 ## Cobertura
 
 COVERAGE G6 (ensayos de campo con datos adicionales), G7 (anexos y documentación geológica), G9 (GEF, tablas .cpt,
-códigos SEP3 por las tablas; UNI y GeProDo no leídos), G11 (perfiles de suelo a partir de un sondeo, CPT, SPT, DPT,
-PMT o DMT) — RockFace Terra 1.9.0.
+bases SEP3 desde la 1.12.1; UNI y GeProDo no leídos), G11 (perfiles de suelo a partir de un sondeo, CPT, SPT, DPT,
+PMT o DMT) — RockFace Terra 1.9.0 y 1.12.1.

@@ -81,7 +81,8 @@ rf.terra.make_backup(prj.raw, keep=10)
 ## Límites y problemas comunes
 
 * GEF, los archivos .cpt, UNI y los demás formatos de ensayos de campo llegan con los ensayos en la 1.9.0.
-* Los datums distintos de SIRGAS 2000 y WGS 84 (SAD 69, Córrego Alegre) se rechazan: conviértalos antes.
+* Los datums distintos de SIRGAS 2000, WGS 84 y (desde la 1.12.1) ETRS89 (SAD 69, Córrego Alegre, DHDN) se
+  rechazan: conviértalos antes.
 * El AGS4 sin acentos pierde los acentos de las descripciones; desmarque la opción cuando el programa que recibe lea
   UTF-8.
 

@@ -37,6 +37,11 @@ weights to the soils of the site (the **Soils** tab); without them, the cone est
 6. Open **Documentation and attachments**. Fill in the geologist, date, equipment, operator, weather, the geological
    documentation and notes, and attach photographs and documents. Then click **Save documentation**.
 7. Several GEF files at once go into the site from **Files and backups → GEF (cones and borings)…**.
+8. A SEP3 borehole database (the format of the German geological surveys, a Microsoft Access file `.mdb` or
+   `.accdb`) goes into the site from **Files and backups → SEP3 database (.mdb, .accdb)…**: every boring with its
+   position, elevation, final depth and dates, its layers (the petrography code as the material, with its textures, and
+   the stratigraphy as the unit; the other codes and the sub-layers kept with each layer) and its groundwater
+   readings. What could not be read (an unknown coordinate system, Gauss-Krüger coordinates) is listed.
 
 ## Options
 
@@ -91,11 +96,13 @@ rf.insitu.dissipation(times_s, u_kpa, u0=40.0)
 * A point without a water level computes u₀ = 0. Type the water depth, or read the water level.
 * GEF systems that are not EPSG codes (the Dutch RD, 31000) leave the point without coordinates. Place it on the map,
   or give its EPSG.
-* UNI and GeProDo files are not read, because their specifications are not public. SEP3 tables are read through the
-  mapped table import with their PETRO codes.
+* UNI and GeProDo files are not read, because their specifications are not public.
+* SEP3: ETRS89 / UTM coordinates are placed; Gauss-Krüger (DHDN) coordinates need a datum shift and are left out —
+  convert them to ETRS89 / UTM first. Field names that differ from the SEP3 documentation are given in the mapping of
+  `import_sep3` (script). The reading was checked on tables in the SEP3 layout, not yet on a database from a survey.
 
 ## Coverage
 
 COVERAGE G6 (field tests with additional data), G7 (attachments and geological documentation), G9 (GEF, the .cpt
-tables, SEP3 codes through the tables; UNI and GeProDo not read), G11 (soil profiles from a boring, a CPT, an SPT,
-DPT, PMT or DMT) — RockFace Terra 1.9.0.
+tables, SEP3 databases from 1.12.1; UNI and GeProDo not read), G11 (soil profiles from a boring, a CPT, an SPT,
+DPT, PMT or DMT) — RockFace Terra 1.9.0 and 1.12.1.
