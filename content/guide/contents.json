@@ -95,7 +95,8 @@
     "groups_figures",
     "las_export",
     "dating",
-    "evolution_column"
+    "evolution_column",
+    "explorer_boreholes"
    ]
   },
   {
@@ -173,6 +174,7 @@
     "terra_earthworks",
     "terra_uncertainty",
     "terra_model_uncertainty",
+    "terra_deep",
     "terra_field",
     "terra_field_phone",
     "terra_dictation",
