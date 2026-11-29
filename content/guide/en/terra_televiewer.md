@@ -20,6 +20,8 @@ logging company) and the table of structures (CSV or tab-separated text).
 3. The preview shows the first sheet: the wall with the sinusoids in red, the virtual core and the list of
    structures with dip, direction, class and kind.
 4. **Sheets 1:50 as PDF…** or **as DXF…** writes every 8 m sheet and a last sheet with the net and the rose.
+5. **Propose sinusoids (AI)…** proposes the planes on the picture with their true attitude, for you to accept (see
+   *AI on core boxes, borehole images and scanned logs*).
 
 ## Options
 

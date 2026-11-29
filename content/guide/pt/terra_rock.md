@@ -27,6 +27,8 @@ impenetrável pode seguir em rocha: a revisão da aba **SPT e boletim** pergunta
    preenchimento e sua espessura, superfície. A classe do mergulho H, SH, I ou SV é escrita para você.
 5. **Caixas**: acrescente uma fotografia por caixa com o seu intervalo; **Fotografias em PDF…** imprime quatro por
    folha.
+   **Ler as fotos (IA)…** lê nas fotografias a recuperação, os pedaços, o RQD e as fraturas das manobras, para você
+   aceitar (veja *IA nas caixas de testemunho, nas imagens de furo e nos perfis escaneados*).
 6. **Perda d'água (Lugeon)**: a profundidade do obturador, o fundo do trecho ensaiado, a altura do manômetro e o nível
    d'água; depois a pressão no manômetro e a vazão de cada estágio. **Calcular** dá as cargas efetivas, as perdas
    específicas, os valores em Lugeon, o comportamento dos estágios, o valor adotado, o K e a classe H1–H5;

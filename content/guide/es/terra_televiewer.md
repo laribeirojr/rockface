@@ -20,6 +20,8 @@ entrega la empresa de perfilaje) y la tabla de estructuras (CSV o texto separado
 3. La vista previa muestra la primera hoja: la pared con las sinusoides en rojo, el testigo virtual y la lista de
    estructuras con buzamiento, dirección, clase y tipo.
 4. **Hojas 1:50 en PDF…** o **en DXF…** escribe cada hoja de 8 m y una última hoja con la red y la roseta.
+5. **Proponer sinusoides (IA)…** propone los planos en la imagen con su actitud real, para que usted los acepte
+   (vea *IA en las cajas de testigos, las imágenes de pozo y los perfiles escaneados*).
 
 ## Opciones
 

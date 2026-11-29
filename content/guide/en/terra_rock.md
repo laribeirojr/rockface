@@ -26,6 +26,8 @@ can go on in rock: the review of the tab **SPT and log** asks for it.
 4. **Discontinuities**: depth, kind, dip, dip direction (oriented cores), walls D1–D5, infill and its thickness,
    surface. The dip class H, SH, I or SV is written for you.
 5. **Core boxes**: add a photograph per box with its interval; **Photographs as PDF…** prints four per sheet.
+   **Read the photos (AI)…** reads the runs' recovery, pieces, RQD and fractures from the photographs, for you to
+   accept (see *AI on core boxes, borehole images and scanned logs*).
 6. **Water loss (Lugeon)**: the packer depth, the bottom of the tested length, the gauge height and the water level,
    then the gauge pressure and the flow of each stage; **Compute** gives the effective heads, the specific losses,
    the Lugeon values, the behaviour of the stages, the adopted value, K and the class H1–H5; **Save the test**.

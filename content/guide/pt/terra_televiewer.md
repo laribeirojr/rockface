@@ -20,6 +20,8 @@ empresa de perfilagem entrega) e a tabela de estruturas (CSV ou texto separado p
 3. A prévia mostra a primeira folha: a parede com as senoides em vermelho, o testemunho virtual e a lista de
    estruturas com mergulho, direção, classe e tipo.
 4. **Folhas 1:50 em PDF…** ou **em DXF…** grava cada folha de 8 m e uma última folha com a rede e a roseta.
+5. **Propor senoides (IA)…** propõe os planos na imagem com a sua atitude verdadeira, para você aceitar (veja
+   *IA nas caixas de testemunho, nas imagens de furo e nos perfis escaneados*).
 
 ## Opções
 

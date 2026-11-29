@@ -26,6 +26,9 @@ impenetrable puede seguir en roca: la revisión de la pestaña **SPT y perfil** 
 4. **Discontinuidades**: profundidad, tipo, buzamiento, dirección de buzamiento (testigos orientados), paredes D1–D5,
    relleno y su espesor, superficie. La clase del buzamiento H, SH, I o SV se escribe sola.
 5. **Cajas**: agregue una fotografía por caja con su intervalo; **Fotografías en PDF…** imprime cuatro por hoja.
+   **Leer las fotos (IA)…** lee en las fotografías la recuperación, los trozos, el RQD y las fracturas de las
+   maniobras, para que usted los acepte (vea *IA en las cajas de testigos, las imágenes de pozo y los perfiles
+   escaneados*).
 6. **Pérdida de agua (Lugeon)**: la profundidad del obturador, el fondo del tramo ensayado, la altura del manómetro y
    el nivel de agua; luego la presión en el manómetro y el caudal de cada etapa. **Calcular** da las cargas efectivas,
    las pérdidas específicas, los valores en Lugeon, el comportamiento de las etapas, el valor adoptado, el K y la
