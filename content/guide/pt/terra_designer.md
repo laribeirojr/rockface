@@ -31,7 +31,7 @@ página.
      seu levantamento.
    * o cabeçalho em todas as páginas ou só na primeira, e o rodapé em todas ou só na última;
    * **uma folha contínua** em vez de páginas.
-2. Aba **Colunas**: **Acrescentar coluna** de um de dez tipos. **Subir** e **Descer** mudam a ordem, e cada coluna
+2. Aba **Colunas**: **Acrescentar coluna** de um de quinze tipos. **Subir** e **Descer** mudam a ordem, e cada coluna
    tem a sua largura (ou um x fixo) e título.
    * **Profundidade**: profundidade medida, cota ou TVD, marcas maiores e menores.
    * **Curvas**: várias por coluna, com linhas e símbolos, escala linear ou logarítmica e volta. Podem ser
@@ -47,6 +47,18 @@ página.
      zero e os negativos para o outro, em duas cores.
    * **Porcentagens**: várias colunas empilhadas até 100 %.
    * **Pontos** e **pontos por classes**: símbolos em profundidades com rótulos, e classes por faixas de valor.
+   * **Imagens**: fotografias dos testemunhos nos seus intervalos, de uma tabela de caminhos ou das fotos das caixas
+     do furo. Uma imagem cortada pela página mostra a sua parte.
+   * **Perfil escaneado**: um perfil em papel (uma imagem ou uma página de PDF) posicionado pelas profundidades de
+     topo e base ou registrado em pontos de profundidade de uma tabela de faixa (ID do furo, perfil, pixel,
+     profundidade). Cada página mostra a faixa das suas profundidades. **Marcar camadas…** transforma cliques no
+     perfil escaneado em topos guardados numa tabela e desenhados na coluna.
+   * **Girinos**: mergulho e direção do mergulho ao longo do furo. O ponto fica no mergulho de 0 a 90° e a cauda
+     aponta para a direção do mergulho, com o norte para cima. Vêm de uma tabela ou das descontinuidades e do
+     imageamento do furo.
+   * **Gráfico cruzado**: duas colunas do furo uma contra a outra num quadro, com cores do topo à base, a reta de
+     regressão e o R².
+   * **Função**: uma curva de uma fórmula das colunas da tabela, como `GR * 2` ou `log10(RES)`.
 3. **Esquemas…** ligam valores a preenchimentos, hachuras, linhas, símbolos e rótulos. Quatro tipos:
    * **palavra-chave**: casa com o valor inteiro ou com parte dele, diferenciando maiúsculas ou não;
    * **faixa**: de–até;
@@ -68,7 +80,12 @@ página.
    `{elevation}`, `{site}`, `{company}`, `{page}`, `{pages}` e `{scale}`, ou com uma coluna de uma tabela de colares
    ou de dados do projeto, como `{settings:Driller}`. **Organizar** os objetos selecionados: alinhá-los, dar a eles o
    mesmo tamanho, espaçá-los por igual, ou trazê-los para a frente ou mandá-los para trás.
-5. Escolha o **furo** no alto. Passe as páginas com ◀ ▶. **Exportar** para PDF, DXF, Word, DWG ou PNG.
+5. Escolha o **furo** no alto. **Furos ao lado** (aba da página) desenha outros furos lado a lado com as mesmas
+   colunas. Passe as páginas com ◀ ▶. **Exportar** para PDF, DXF, Word, DWG ou PNG.
+6. **Exportar → Todos os furos…** grava o modelo para todos os furos da obra, num só PDF ou num arquivo por furo.
+   **Salvar como modelo de arquivo…** guarda o modelo num arquivo, com as tabelas que ele lê e os seus esquemas.
+   **Abrir um modelo de arquivo…** aplica o modelo a outra obra: as tabelas são ligadas pelo nome, ou pelo tipo e
+   pelas colunas, ou escolhidas por você.
 
 ## Como funciona
 
@@ -95,6 +112,8 @@ d["columns"].append(rf.terra_designer.new_column("bar", table="Logs", column="SP
 s.save_design(d)
 s.scheme_from_soils()
 s.write_design("Perfil gama", "SP-01", "SP-01.pdf")
+s.write_template("Perfil gama", "gama.rftemplate")
+s.write_logs_designed("Perfil gama", "todos_os_furos.pdf", one_file=True)
 ```
 
 ## Limites e problemas comuns
@@ -103,10 +122,11 @@ s.write_design("Perfil gama", "SP-01", "SP-01.pdf")
 * As hachuras são as do RockFace: areia, silte, argila, pedregulho, matacões, orgânico, turfa, aterro, rocha e uma
   hachura diagonal.
 * As cores de linhas e símbolos vão para o PDF e as imagens. O DXF as mantém por camada.
-* As colunas de **imagens**, **perfis escaneados (raster)**, **girinos**, **gráfico cruzado** e **função**, os
-  modelos aplicados a muitos furos, vários furos lado a lado e todos os furos de uma vez vêm no RockFace Terra
-  1.18.0.
+* Um perfil escaneado é cortado em faixas retas. Com a profundidade vertical verdadeira, a faixa não se curva com a
+  trajetória.
+* Furos lado a lado compartilham o intervalo de profundidade e a escala. Alinhá-los pela cota ou num marco fica nas
+  seções.
 
 ## Cobertura
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.

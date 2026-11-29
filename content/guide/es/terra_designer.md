@@ -30,7 +30,7 @@ página por página.
      sigue su levantamiento.
    * el encabezado en todas las páginas o solo en la primera, y el pie en todas o solo en la última;
    * **una hoja continua** en lugar de páginas.
-2. Pestaña **Columnas**: **Añadir una columna** de uno de diez tipos. **Subir** y **Bajar** cambian el orden, y cada
+2. Pestaña **Columnas**: **Añadir una columna** de uno de quince tipos. **Subir** y **Bajar** cambian el orden, y cada
    columna tiene su ancho (o una x fija) y título.
    * **Profundidad**: profundidad medida, cota o TVD, marcas mayores y menores.
    * **Curvas**: varias por columna, con líneas y símbolos, escala lineal o logarítmica y vuelta. Se pueden rellenar
@@ -46,6 +46,18 @@ página por página.
      negativos al otro, en dos colores.
    * **Porcentajes**: varias columnas apiladas hasta el 100 %.
    * **Puntos** y **puntos por clases**: símbolos en profundidades con etiquetas, y clases por rangos de valor.
+   * **Imágenes**: fotografías de los testigos en sus intervalos, de una tabla de rutas o de las fotos de las cajas
+     del sondeo. Una imagen cortada por la página muestra su parte.
+   * **Perfil escaneado**: un perfil en papel (una imagen o una página de PDF) ubicado por sus profundidades de tope
+     y base o registrado en puntos de profundidad de una tabla de rango (ID del sondeo, perfil, píxel, profundidad).
+     Cada página muestra la franja de sus profundidades. **Marcar capas…** convierte clics en el perfil escaneado en
+     topes guardados en una tabla y dibujados en la columna.
+   * **Renacuajos**: buzamiento y dirección de buzamiento a lo largo del sondeo. El punto queda en el buzamiento de
+     0 a 90° y la cola apunta a la dirección de buzamiento, con el norte arriba. Vienen de una tabla o de las
+     discontinuidades y del registro de imágenes del sondeo.
+   * **Gráfico cruzado**: dos columnas del sondeo una contra otra en un recuadro, con colores del tope a la base, la
+     recta de regresión y el R².
+   * **Función**: una curva de una fórmula de las columnas de la tabla, como `GR * 2` o `log10(RES)`.
 3. **Esquemas…** vinculan valores con rellenos, tramas, líneas, símbolos y etiquetas. Cuatro tipos:
    * **palabra clave**: coincide con el valor entero o con parte de él, distinguiendo mayúsculas o no;
    * **rango**: desde–hasta;
@@ -67,7 +79,12 @@ página por página.
    `{elevation}`, `{site}`, `{company}`, `{page}`, `{pages}` y `{scale}`, o con una columna de una tabla de collares
    o de datos del proyecto, como `{settings:Driller}`. **Organizar** los objetos seleccionados: alinearlos, darles el
    mismo tamaño, espaciarlos por igual, o traerlos al frente o enviarlos al fondo.
-5. Elija el **sondeo** arriba. Pase las páginas con ◀ ▶. **Exportar** a PDF, DXF, Word, DWG o PNG.
+5. Elija el **sondeo** arriba. **Sondeos al lado** (pestaña de la página) dibuja otros sondeos lado a lado con las
+   mismas columnas. Pase las páginas con ◀ ▶. **Exportar** a PDF, DXF, Word, DWG o PNG.
+6. **Exportar → Todos los sondeos…** escribe el diseño para todos los sondeos de la obra, en un solo PDF o en un
+   archivo por sondeo. **Guardar como plantilla…** guarda el diseño en un archivo, con las tablas que lee y sus
+   esquemas. **Abrir una plantilla…** la aplica a otra obra: las tablas se vinculan por nombre, o por tipo y
+   columnas, o las elige usted.
 
 ## Cómo funciona
 
@@ -94,6 +111,8 @@ d["columns"].append(rf.terra_designer.new_column("bar", table="Logs", column="SP
 s.save_design(d)
 s.scheme_from_soils()
 s.write_design("Perfil gamma", "SP-01", "SP-01.pdf")
+s.write_template("Perfil gamma", "gamma.rftemplate")
+s.write_logs_designed("Perfil gamma", "todos_los_sondeos.pdf", one_file=True)
 ```
 
 ## Límites y problemas comunes
@@ -102,10 +121,11 @@ s.write_design("Perfil gamma", "SP-01", "SP-01.pdf")
 * Las tramas son las de RockFace: arena, limo, arcilla, grava, bolos, orgánico, turba, relleno, roca y un rayado
   diagonal.
 * Los colores de líneas y símbolos van al PDF y a las imágenes. El DXF los conserva por capa.
-* Las columnas de **imágenes**, **perfiles escaneados (raster)**, **renacuajos**, **gráfico cruzado** y **función**,
-  las plantillas aplicadas a muchos sondeos, varios sondeos lado a lado y todos los sondeos a la vez llegan en
-  RockFace Terra 1.18.0.
+* Un perfil escaneado se corta en franjas rectas. Con la profundidad vertical verdadera, la franja no se curva con
+  la trayectoria.
+* Los sondeos lado a lado comparten el rango de profundidad y la escala. Alinearlos por cota o en un marcador está en
+  las secciones.
 
 ## Cobertura
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.

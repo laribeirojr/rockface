@@ -28,7 +28,7 @@ a footer, and the design draws for any hole, page by page.
    * down the page, measured depth or **true vertical depth**. A deviated hole follows its survey.
    * the header on every page or on the first only, and the footer on every page or on the last only;
    * **one continuous sheet** instead of pages.
-2. **Columns** tab: **Add a column** of one of ten types. **Up** and **Down** change the order, and each column has
+2. **Columns** tab: **Add a column** of one of fifteen types. **Up** and **Down** change the order, and each column has
    its width (or a fixed x) and title.
    * **Depth**: measured depth, elevation or TVD, major and minor ticks.
    * **Curves**: several per column, with lines and symbols, a linear or logarithmic scale and wrap-around. They can
@@ -44,6 +44,16 @@ a footer, and the design draws for any hole, page by page.
      values to the other, in two colours.
    * **Percentages**: several columns stacked to 100 %.
    * **Posts** and **classed posts**: symbols at depths with labels, and classes by value ranges.
+   * **Pictures**: core photographs at their intervals, from a table of paths or from the hole's box photos. A
+     picture cut by a page shows its own part.
+   * **Scanned log**: a paper log (a picture or a page of a PDF) placed by its top and base depths or registered at
+     depth points of a range table (hole ID, log, pixel, depth). Each page shows the band of its depths. **Pick layer
+     marks…** turns clicks on the scan into tops kept in a table and drawn across the column.
+   * **Tadpoles**: dip and dip direction down the hole. The dot sits at the dip across 0–90° and the tail points to
+     the dip direction, with north up. They come from a table or from the hole's discontinuities and televiewer.
+   * **Crossplot**: two columns of the hole against each other in a box, coloured from top to base, with the
+     regression line and R².
+   * **Function**: a curve of a formula of the table's columns, such as `GR * 2` or `log10(RES)`.
 3. **Schemes…** link values to fills, patterns, lines, symbols and labels. Four kinds:
    * **keyword**: matched on the whole value or as part of it, with or without case;
    * **range**: from–up to;
@@ -65,7 +75,11 @@ a footer, and the design draws for any hole, page by page.
    `{site}`, `{company}`, `{page}`, `{pages}` and `{scale}`, or with a column of a collar or settings table, such as
    `{settings:Driller}`. **Arrange** the selected objects: align them, give them the same size, space them evenly,
    or bring them forward or send them back.
-5. Choose the **hole** at the top. Turn the pages with ◀ ▶. **Export** to PDF, DXF, Word, DWG or PNG.
+5. Choose the **hole** at the top. **Holes beside it** (page tab) draws other holes side by side with the same
+   columns. Turn the pages with ◀ ▶. **Export** to PDF, DXF, Word, DWG or PNG.
+6. **Export → Every hole…** writes the design for every hole of the site, in one PDF or one file per hole.
+   **Save as a template…** keeps the design in a file with the tables it reads and its schemes. **Open a
+   template…** applies it to another site: tables are matched by name, or by kind and columns, or chosen by you.
 
 ## How it works
 
@@ -91,6 +105,8 @@ d["columns"].append(rf.terra_designer.new_column("bar", table="Logs", column="SP
 s.save_design(d)
 s.scheme_from_soils()
 s.write_design("Gamma log", "SP-01", "SP-01.pdf")
+s.write_template("Gamma log", "gamma.rftemplate")
+s.write_logs_designed("Gamma log", "every_hole.pdf", one_file=True)
 ```
 
 ## Limits and common problems
@@ -99,9 +115,10 @@ s.write_design("Gamma log", "SP-01", "SP-01.pdf")
 * The patterns are RockFace's own: sand, silt, clay, gravel, boulders, organic, peat, fill, rock and a diagonal
   hatch.
 * The colours of lines and symbols go into the PDF and the images. The DXF keeps them by layer.
-* The **graphic**, **scanned (raster)**, **tadpole**, **crossplot** and **function** columns, templates applied to
-  many holes, several holes side by side, and every hole at once come in RockFace Terra 1.18.0.
+* A scanned log is cut into straight bands. With true vertical depth, a band is not bent to the path.
+* Holes side by side share the depth range and the scale. Aligning them by elevation or on a marker bed is in the
+  sections.
 
 ## Coverage
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.
