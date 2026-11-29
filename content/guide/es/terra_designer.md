@@ -72,7 +72,8 @@ página por página.
    * discordancias (una línea ondulada);
    * imágenes;
    * la **leyenda** de un esquema;
-   * una **barra de escala**.
+   * una **barra de escala**;
+   * el **mapa de sondeos** de la obra, con el sondeo del perfil marcado (vea *Mapa de sondeos y SIG*).
 
    Ponga cada objeto en el encabezado, en el pie o en el perfil, donde se puede anclar a una profundidad. Los puntos
    van en milímetros. El **texto** se puede vincular a los datos con `{hole_id}`, `{easting}`, `{northing}`,
@@ -80,7 +81,8 @@ página por página.
    o de datos del proyecto, como `{settings:Driller}`. **Organizar** los objetos seleccionados: alinearlos, darles el
    mismo tamaño, espaciarlos por igual, o traerlos al frente o enviarlos al fondo.
 5. Elija el **sondeo** arriba. **Sondeos al lado** (pestaña de la página) dibuja otros sondeos lado a lado con las
-   mismas columnas. Pase las páginas con ◀ ▶. **Exportar** a PDF, DXF, Word, DWG o PNG.
+   mismas columnas. Pase las páginas con ◀ ▶. **Exportar** a PDF, DXF, Word, DWG,
+   SVG, EPS, EMF o imagen (PNG, JPEG, TIFF, BMP, GIF; un archivo por página).
 6. **Exportar → Todos los sondeos…** escribe el diseño para todos los sondeos de la obra, en un solo PDF o en un
    archivo por sondeo. **Guardar como plantilla…** guarda el diseño en un archivo, con las tablas que lee y sus
    esquemas. **Abrir una plantilla…** la aplica a otra obra: las tablas se vinculan por nombre, o por tipo y
@@ -128,4 +130,4 @@ s.write_logs_designed("Perfil gamma", "todos_los_sondeos.pdf", one_file=True)
 
 ## Cobertura
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0; ST21, ST24 — 1.19.0.

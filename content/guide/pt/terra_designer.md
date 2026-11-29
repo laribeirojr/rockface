@@ -73,7 +73,8 @@ página.
    * discordâncias (uma linha ondulada);
    * imagens;
    * a **legenda** de um esquema;
-   * uma **barra de escala**.
+   * uma **barra de escala**;
+   * o **mapa de furos** da obra, com o furo do perfil destacado (veja *Mapa de furos e SIG*).
 
    Coloque cada objeto no cabeçalho, no rodapé ou no perfil, onde ele pode ser ancorado numa profundidade. Os
    pontos são em milímetros. O **texto** pode ser vinculado aos dados com `{hole_id}`, `{easting}`, `{northing}`,
@@ -81,7 +82,8 @@ página.
    ou de dados do projeto, como `{settings:Driller}`. **Organizar** os objetos selecionados: alinhá-los, dar a eles o
    mesmo tamanho, espaçá-los por igual, ou trazê-los para a frente ou mandá-los para trás.
 5. Escolha o **furo** no alto. **Furos ao lado** (aba da página) desenha outros furos lado a lado com as mesmas
-   colunas. Passe as páginas com ◀ ▶. **Exportar** para PDF, DXF, Word, DWG ou PNG.
+   colunas. Passe as páginas com ◀ ▶. **Exportar** para PDF, DXF, Word, DWG,
+   SVG, EPS, EMF ou imagem (PNG, JPEG, TIFF, BMP, GIF; um arquivo por página).
 6. **Exportar → Todos os furos…** grava o modelo para todos os furos da obra, num só PDF ou num arquivo por furo.
    **Salvar como modelo de arquivo…** guarda o modelo num arquivo, com as tabelas que ele lê e os seus esquemas.
    **Abrir um modelo de arquivo…** aplica o modelo a outra obra: as tabelas são ligadas pelo nome, ou pelo tipo e
@@ -129,4 +131,4 @@ s.write_logs_designed("Perfil gama", "todos_os_furos.pdf", one_file=True)
 
 ## Cobertura
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0; ST21, ST24 — 1.19.0.

@@ -68,7 +68,8 @@ a footer, and the design draws for any hole, page by page.
    * unconformities (a wavy line);
    * images;
    * the **legend** of a scheme;
-   * a **scale bar**.
+   * a **scale bar**;
+   * the **well map** of the site, with the log's hole ringed (see *Well map and GIS*).
 
    Put each object in the header, the footer or the log, where it can be anchored at a depth. Points are in
    millimetres. **Text** can be linked to the data with `{hole_id}`, `{easting}`, `{northing}`, `{elevation}`,
@@ -76,7 +77,8 @@ a footer, and the design draws for any hole, page by page.
    `{settings:Driller}`. **Arrange** the selected objects: align them, give them the same size, space them evenly,
    or bring them forward or send them back.
 5. Choose the **hole** at the top. **Holes beside it** (page tab) draws other holes side by side with the same
-   columns. Turn the pages with ◀ ▶. **Export** to PDF, DXF, Word, DWG or PNG.
+   columns. Turn the pages with ◀ ▶. **Export** to PDF, DXF, Word, DWG,
+   SVG, EPS, EMF or a picture (PNG, JPEG, TIFF, BMP, GIF; one file per page).
 6. **Export → Every hole…** writes the design for every hole of the site, in one PDF or one file per hole.
    **Save as a template…** keeps the design in a file with the tables it reads and its schemes. **Open a
    template…** applies it to another site: tables are matched by name, or by kind and columns, or chosen by you.
@@ -121,4 +123,4 @@ s.write_logs_designed("Gamma log", "every_hole.pdf", one_file=True)
 
 ## Coverage
 
-COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0.
+COVERAGE ST6, ST7, ST8, ST9, ST10, ST11, ST12, ST13, ST14 — RockFace Terra 1.17.0; ST15, ST17, ST18, ST19, ST20 — 1.18.0; ST21, ST24 — 1.19.0.
