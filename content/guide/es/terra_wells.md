@@ -29,7 +29,9 @@ Una obra con pozos (tipo PM, PZ, PMV o PP) y sus capas. Para los niveles y el ma
 6. **Niveles de agua**: una fila por pozo, una columna por campaña con la carga (m) y, entre paréntesis, la
    profundidad del agua bajo el terreno. **Hidrogramas (PDF)…** dibuja las cargas en el tiempo con la tabla.
 7. **Mapa potenciométrico**: elija la campaña, la equidistancia (vacía para automática), la interpolación y el papel, y
-   pulse **Dibujar**; **Mapa (PDF)…** o **Mapa (DXF)…** escribe el mapa.
+   pulse **Dibujar**; **Mapa (PDF)…** o **Mapa (DXF)…** escribe el mapa. El **Kriging** (1.22.0) ajusta un
+   variograma a las cargas, con tendencia lineal donde la muestran, y **Mostrar → El mapa de error** dibuja la
+   desviación estándar del kriging en lugar de las cargas (vea *RockFace Terra: el modelo 3D con incertidumbre*).
 
 ## Opciones
 

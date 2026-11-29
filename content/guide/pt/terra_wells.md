@@ -28,7 +28,9 @@ Uma obra com poços (tipo PM, PZ, PMV ou PP) e suas camadas. Para os níveis e o
 6. **Níveis d'água**: uma linha por poço, uma coluna por campanha com a carga (m) e, entre parênteses, a profundidade
    da água abaixo do terreno. **Hidrogramas (PDF)…** desenha as cargas no tempo com a tabela.
 7. **Mapa potenciométrico**: escolha a campanha, a equidistância (vazia para automática), a interpolação e o papel, e
-   clique **Desenhar**; **Mapa (PDF)…** ou **Mapa (DXF)…** grava o mapa.
+   clique **Desenhar**; **Mapa (PDF)…** ou **Mapa (DXF)…** grava o mapa. A **Krigagem** (1.22.0) ajusta um
+   variograma às cargas, com tendência linear onde elas mostram uma, e **Mostrar → O mapa de erro** desenha o
+   desvio-padrão da krigagem no lugar das cargas (veja *RockFace Terra: o modelo 3D com incerteza*).
 
 ## Opções
 

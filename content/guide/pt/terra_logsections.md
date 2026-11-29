@@ -30,6 +30,9 @@ para programas 3D.
      termina no meio do caminho, em cunha.
    * **Ligar à mão…**: uma linha entre duas profundidades de dois furos, tracejada.
    * **Cortar uma ligação…**: tira uma ligação automática.
+   * **Propor (correlação)…** (1.22.0): a correlação explicada liga as camadas dos furos em unidades, cada uma com a
+     sua confiança; **Ligar por estas unidades** põe **Ligar** na correlação explicada, as ligações abaixo de 0,7
+     tracejadas e cada ligação abaixo de 0,95 com o valor da confiança.
 4. **Preenchimento** entre as linhas, por um **esquema** (veja *Compositor de perfis*) ou com uma cor e uma hachura
    próprias de cada camada; **Linhas de ligação** ligadas ou não.
 5. **Espaçamento**: as **distâncias reais** numa escala horizontal 1:N, ou **espaçamento igual** com um espaço em

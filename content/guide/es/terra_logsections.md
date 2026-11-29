@@ -30,6 +30,9 @@ contactos y los sondeos para programas 3D.
      termina a medio camino, en cuña.
    * **Conectar a mano…**: una línea entre dos profundidades de dos sondeos, discontinua.
    * **Cortar una conexión…**: quita una conexión automática.
+   * **Proponer (correlación)…** (1.22.0): la correlación explicada une las capas de los sondeos en unidades, cada una
+     con su confianza; **Conectar por estas unidades** pone **Conectar** en la correlación explicada, los enlaces por
+     debajo de 0,7 a trazos y cada enlace por debajo de 0,95 con el valor de su confianza.
 4. **Relleno** entre las líneas, por un **esquema** (vea *Diseñador de perfiles*) o con un color y una trama propios
    de cada capa; **Líneas de conexión** sí o no.
 5. **Espaciado**: las **distancias reales** a una escala horizontal 1:N, o **espaciado igual** con un espacio en

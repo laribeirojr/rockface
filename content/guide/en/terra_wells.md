@@ -28,7 +28,9 @@ A site with wells (kind PM, PZ, PMV or PP) and their layers. For the levels and 
 6. **Water levels**: one row per well, one column per campaign with the head (m) and, in brackets, the depth of the
    water below the ground. **Hydrographs (PDF)…** draws the heads against time with the table.
 7. **Potentiometric map**: choose the campaign, the contour interval (empty for an automatic one), the interpolation
-   and the paper, then **Draw**; **Map (PDF)…** or **Map (DXF)…** writes it.
+   and the paper, then **Draw**; **Map (PDF)…** or **Map (DXF)…** writes it. **Kriging** (1.22.0) fits a variogram
+   to the heads, with a linear trend where they show one, and **Show → The error map** draws the kriging standard
+   deviation instead of the heads (see *RockFace Terra: the 3-D model with uncertainty*).
 
 ## Options
 

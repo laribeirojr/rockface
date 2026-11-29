@@ -28,6 +28,9 @@ site's tables, with the layers connected for you, and writes the contacts and th
      way, as a wedge.
    * **Connect by hand…**: a line between two depths of two holes, drawn dashed.
    * **Cut a connection…**: an automatic connection removed.
+   * **Propose (correlation)…** (1.22.0): the explained correlation links the holes' layers into units, each with its
+     confidence; **Connect by these units** sets **Connect** to the explained correlation, the links under 0.7 dashed
+     and every link under 0.95 labelled with its confidence.
 4. **Fill** between the lines, by a **scheme** (see *Log designer*) or with a colour and pattern of each layer's
    own; **Connection lines** on or off.
 5. **Spacing**: the **true distances** at a horizontal scale 1:N, or **equal spacing** with a gap in millimetres.
