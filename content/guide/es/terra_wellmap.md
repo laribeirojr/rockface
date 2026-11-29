@@ -57,6 +57,8 @@ georreferenciado o en imagen con su archivo de georreferencia, y las curvas de u
    sondeos** dibuja el mapa en un recuadro del encabezado o del pie, con el sondeo del perfil marcado en rojo.
 7. **Tablas → Exportar → Sondeo como LAS 2.0…** escribe las columnas numéricas de un sondeo de una tabla de
    profundidad como archivo LAS, para programas de análisis de perfiles.
+8. **Elegir sondeos** y luego haga clic en los sondeos de una sección en orden en el mapa (otro clic quita uno);
+   **Hacer una sección de perfiles…** los abre en *Secciones de perfiles, 3D y archivos de proyecto*.
 
 ## Cómo funciona
 
@@ -95,4 +97,4 @@ print(rf.transform_points([(-46.5, -23.5)], "EPSG:4326", s.crs()))
 
 ## Cobertura
 
-COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0.
+COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0; ST25 — 1.20.0.

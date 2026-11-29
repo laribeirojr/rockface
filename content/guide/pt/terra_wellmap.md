@@ -57,6 +57,8 @@ georreferenciado ou em imagem com seu arquivo de georreferência, e as curvas de
    furos** desenha o mapa numa caixa do cabeçalho ou do rodapé, com o furo do perfil destacado em vermelho.
 7. **Tabelas → Exportar → Furo como LAS 2.0…** grava as colunas numéricas de um furo numa tabela de profundidade
    como arquivo LAS, para programas de análise de perfis.
+8. **Escolher furos** e depois clique nos furos de uma seção em ordem no mapa (outro clique tira um); **Fazer uma
+   seção de perfis…** os abre em *Seções de perfis, 3D e arquivos de projeto*.
 
 ## Como funciona
 
@@ -95,4 +97,4 @@ print(rf.transform_points([(-46.5, -23.5)], "EPSG:4326", s.crs()))
 
 ## Cobertura
 
-COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0.
+COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0; ST25 — 1.20.0.

@@ -165,6 +165,7 @@
     "terra_tables",
     "terra_designer",
     "terra_wellmap",
+    "terra_logsections",
     "terra_sections",
     "terra_correlation",
     "terra_model",

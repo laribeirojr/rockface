@@ -57,6 +57,8 @@ file, and a hole's curves as a LAS file.
    box of the header or footer, with the log's hole ringed in red.
 7. **Tables → Export → Hole as LAS 2.0…** writes a hole's numeric columns of a depth table as a LAS file, for
    log-analysis programs.
+8. **Pick holes**, then click the holes of a section in order on the map (a second click drops one); **Make a
+   log section…** opens them in *Log sections, 3-D and project files*.
 
 ## How it works
 
@@ -94,4 +96,4 @@ print(rf.transform_points([(-46.5, -23.5)], "EPSG:4326", s.crs()))
 
 ## Coverage
 
-COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0.
+COVERAGE ST21, ST22, ST23, ST24 — RockFace Terra 1.19.0; ST25 — 1.20.0.
