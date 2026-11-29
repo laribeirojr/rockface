@@ -163,6 +163,7 @@
     "terra_field_tests",
     "terra_soils",
     "terra_tables",
+    "terra_designer",
     "terra_sections",
     "terra_correlation",
     "terra_model",
