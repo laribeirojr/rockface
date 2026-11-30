@@ -192,7 +192,8 @@
     "tempo_basics",
     "tempo_surfaces",
     "tempo_model",
-    "tempo_burial"
+    "tempo_burial",
+    "tempo_thermal"
    ]
   },
   {
