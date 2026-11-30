@@ -4,7 +4,7 @@
 
 O autoteste verifica, em cerca de um minuto, que o RockFace funciona neste computador: o que depende do computador e
 não do programa — as bibliotecas, os relatórios em todos os formatos, os arquivos, as figuras, o processamento de
-imagens e volumes, os modelos de IA, a Mio e as cinco janelas na tela de verdade. Execute-o depois de instalar e
+imagens e volumes, os modelos de IA, a Mio e as seis janelas na tela de verdade. Execute-o depois de instalar e
 sempre que algo se comportar de modo estranho; o relatório dele é o que a equipe do RockFace pede quando você relata
 um problema.
 
@@ -16,7 +16,7 @@ um problema.
 ## Passo a passo
 
 1. No RockFace Petro: **Ajuda → Executar o autoteste…**.
-2. A janela lista cada verificação quando ela termina. Os cinco programas abrem e fecham sozinhos: não clique neles.
+2. A janela lista cada verificação quando ela termina. Os seis programas abrem e fecham sozinhos: não clique neles.
 3. No fim, **Abrir o relatório** mostra o `report.html` no navegador, com as imagens que ele fez; **Abrir a pasta**
    mostra a pasta com `report.html`, `report.json` e `selftest.zip`.
 4. Se uma verificação falhou, envie o `selftest.zip` com o seu relato (veja [Enviar a sua opinião](feedback.md)).
@@ -26,7 +26,7 @@ um problema.
 | Onde | O que faz |
 |---|---|
 | `rockface selftest` | As mesmas verificações num terminal, sem as janelas |
-| `--gui` | Também abre e fotografa as cinco janelas (Ajuda → Executar o autoteste… faz isso) |
+| `--gui` | Também abre e fotografa as seis janelas (Ajuda → Executar o autoteste… faz isso) |
 | `--quick` | Só o relatório HTML entre os formatos de relatório |
 | `-o PASTA` | A pasta do relatório (padrão: uma pasta temporária nova) |
 | `--open` | Abre o `report.html` no fim |
@@ -46,7 +46,7 @@ um problema.
 | IA | O modelo de lâminas que vem com o programa aplicado à lâmina sintética (edição AI; "não se aplica" na outra), o dispositivo e se o treinamento está disponível |
 | Mio | Uma pergunta em linguagem comum lida pelas regras |
 | Servidor | O driver PostgreSQL do modo servidor |
-| Interface | As cinco janelas, o tamanho e a escala da tela |
+| Interface | As seis janelas, o tamanho e a escala da tela |
 
 Cada verificação é independente: uma falha nunca interrompe as outras. Uma verificação que não se aplica à
 instalação (os modelos de IA na edição sem IA) é marcada "não se aplica", e não como falha.

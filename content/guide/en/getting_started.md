@@ -3,8 +3,8 @@
 ## What it is for
 
 RockFace Suite describes, images, queries and measures sedimentary rocks, from the thin section to the database.
-It is five programs that open the same project and the same thin section, so what one writes the others read at
-once:
+It is six programs that open the same project — five on the thin section and the well, and Terra on the shallow
+subsurface of a site —, so what one writes the others read at once:
 
 | Program | For | Opens with |
 |---|---|---|
@@ -13,6 +13,7 @@ once:
 | **RockFace Explorer** | queries over a collection, the dashboard, groups, figures, presentations, LAS, dating, paragenetic evolution | Home → **Explorer** (Ctrl+Shift+E) or `rockface-explorer` |
 | **RockFace Lab** | image analysis of a section: crop, filters, registration, segmentation, objects, measurements | Home → **Lab** (Ctrl+Shift+L) or `rockface-lab` |
 | **RockFace MC** | micro-CT volumes, whole cores and image logs of a well | Home → **MC** (Ctrl+Shift+M) or `rockface-mc` |
+| **RockFace Terra** | the investigation of a site's shallow subsurface: borings, SPT, wells, field tests, sections, the 3-D model, earthworks | Home → **Terra** (Ctrl+Shift+T) or `rockface-terra` |
 
 ## Before you start
 
@@ -25,7 +26,7 @@ once:
 ### The start page
 
 1. Open **RockFace Petro**. The start page shows **New project**, **Open project…**, **Connect to server** and
-   **Open the illustrative example**, the **Recent** projects, and the five programs of **The RockFace Suite**.
+   **Open the illustrative example**, the **Recent** projects, and the six programs of **The RockFace Suite**.
 2. Choose **Open the illustrative example** to look around first. It writes a small project with invented samples
    (every name is marked ILLUSTRATIVE) and opens it.
 3. Or drag a `.rockface` file onto the window to open it.
@@ -81,7 +82,7 @@ images, analyses, U-Pb spots and a stratigraphic table. It is meant for trying R
 
 A project is one `.rockface` file (an SQLite database) or a database on a PostgreSQL server shared by a team (page
 [Working together on a server](server.md)). Every image, counted point and spot analysis is stored in the coordinate frame of
-its thin section (millimetres), never only in image pixels, so the five programs agree on where things are. Files
+its thin section (millimetres), never only in image pixels, so the programs agree on where things are. Files
 written by an older version are upgraded when opened; a file written by a newer version is refused with a message.
 
 ## From a script

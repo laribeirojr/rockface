@@ -4,7 +4,7 @@
 
 The self-test checks, in about a minute, that RockFace works on this computer: what depends on the computer rather
 than on the program — its libraries, the reports in every format, the files, the figures, the image and volume
-pipelines, the AI models, Mio and the five windows on the real screen. Run it after installing and whenever
+pipelines, the AI models, Mio and the six windows on the real screen. Run it after installing and whenever
 something behaves strangely; its report is what the RockFace team asks for when you report a problem.
 
 ## Before you start
@@ -15,7 +15,7 @@ something behaves strangely; its report is what the RockFace team asks for when 
 ## Step by step
 
 1. In RockFace Petro: **Help → Run the self-test…**.
-2. The window lists each check as it ends. The five programs open and close by themselves: do not click them.
+2. The window lists each check as it ends. The six programs open and close by themselves: do not click them.
 3. At the end, **Open the report** shows `report.html` in the browser, with the pictures it made; **Open the
    folder** shows the folder with `report.html`, `report.json` and `selftest.zip`.
 4. If a check failed, send `selftest.zip` with your report (see [Sending your opinion](feedback.md)).
@@ -25,7 +25,7 @@ something behaves strangely; its report is what the RockFace team asks for when 
 | Where | What it does |
 |---|---|
 | `rockface selftest` | The same checks from a terminal, without the windows |
-| `--gui` | Also opens and photographs the five windows (Help → Run the self-test… does it) |
+| `--gui` | Also opens and photographs the six windows (Help → Run the self-test… does it) |
 | `--quick` | Only the HTML report among the report formats |
 | `-o FOLDER` | The folder of the report (default: a new temporary folder) |
 | `--open` | Opens `report.html` when done |
@@ -45,7 +45,7 @@ something behaves strangely; its report is what the RockFace team asks for when 
 | AI | The shipped thin-section model applied to the synthetic section (AI edition; "not applicable" in the other), the device and whether training is available |
 | Mio | A question in plain language read by the rules |
 | Server | The PostgreSQL driver of server mode |
-| Interface | The five windows, the screen size and scale |
+| Interface | The six windows, the screen size and scale |
 
 Each check is independent: one failure never stops the others. A check that does not apply to the installation
 (the AI models in the edition without AI) is marked "not applicable", not failed.

@@ -74,8 +74,8 @@ s.write_logs("boletins", fmt="pdf")
 
 ## Limites e problemas comuns
 
-* A sondagem rotativa e a mista abaixo do SPT (manobras, recuperação, RQD, classes da ABGE 109) vêm na 1.7.0; até lá
-  o boletim de uma sondagem mista mostra a sua parte em SPT.
+* A parte em rocha de uma sondagem mista ou rotativa (manobras, recuperação, RQD, classes da ABGE 109) é lançada na
+  aba **Rocha** (*RockFace Terra: sondagens rotativas e mistas*); o boletim SM ou SR a mostra ao lado do SPT.
 * As hachuras seguem as convenções usuais do desenho geológico; a NBR 13441 não é pública e não é reproduzida.
 * O logotipo é desenhado só no PDF; o DXF deixa o espaço para ele.
 

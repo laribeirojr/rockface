@@ -73,8 +73,8 @@ s.write_logs("logs", fmt="pdf")
 
 ## Limits and common problems
 
-* Rotary and mixed borings below the SPT (runs, recovery, RQD, classes of ABGE 109) come in 1.7.0; until then a mixed
-  boring's log shows its SPT part.
+* The rock part of a mixed or rotary boring (runs, recovery, RQD, classes of ABGE 109) is entered on the **Rock** tab
+  (*RockFace Terra: rotary and mixed borings*); the SM or SR log shows it beside the SPT.
 * The hatches follow the usual conventions of geological drawing; NBR 13441 is not public and is not reproduced.
 * A logo is drawn in the PDF only; the DXF leaves room for it.
 

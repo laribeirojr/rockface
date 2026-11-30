@@ -80,7 +80,9 @@ rf.terra.make_backup(prj.raw, keep=10)
 
 ## Límites y problemas comunes
 
-* GEF, los archivos .cpt, UNI y los demás formatos de ensayos de campo llegan con los ensayos en la 1.9.0.
+* Los archivos de los ensayos de campo (GEF, tablas .cpt, .dat y CSV) se leen en la pestaña **Ensayos de campo**
+  (*RockFace Terra: ensayos de cono, penetración dinámica, dilatómetro, presiómetro y veleta*); UNI y GeProDo no se
+  leen, porque sus especificaciones no son públicas.
 * Los datums distintos de SIRGAS 2000, WGS 84 y (desde la 1.12.1) ETRS89 (SAD 69, Córrego Alegre, DHDN) se
   rechazan: conviértalos antes.
 * El AGS4 sin acentos pierde los acentos de las descripciones; desmarque la opción cuando el programa que recibe lea

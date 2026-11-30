@@ -120,13 +120,8 @@ ex = prj.terra_example(seed=11)            # a obra ILUSTRATIVA de verdade conhe
 ## Limites e problemas comuns
 
 * As conferências são perguntas, não recusas: o registro de campo é do engenheiro.
-* Vários recursos chegam nas próximas versões do Terra (1.6.0–1.11.0):
-  - o boletim SPT;
-  - as manobras da rotativa, as caixas e o imageamento de furo;
-  - o desenho construtivo dos poços e o mapa potenciométrico;
-  - as seções e o modelo 3D.
-
-  Esta versão já guarda os dados deles (ensaios, construção) e os lê e grava nos arquivos de troca.
+* O boletim SPT, a parte em rocha, os poços, as seções e o modelo 3D têm as suas páginas: veja *RockFace Terra: o SPT
+  e o boletim de sondagem* e as seguintes.
 * Coordenadas em SAD 69 ou Córrego Alegre exigem uma transformação de datum: converta-as antes para SIRGAS 2000.
 
 ## Cobertura

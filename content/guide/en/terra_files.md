@@ -78,7 +78,9 @@ rf.terra.make_backup(prj.raw, keep=10)
 
 ## Limits and common problems
 
-* GEF, the .cpt files, UNI and the other formats of field tests come with the tests in 1.9.0.
+* The files of the field tests (GEF, .cpt, .dat and CSV tables) are read on the **Field tests** tab (*RockFace Terra:
+  cone, dynamic probing, dilatometer, pressuremeter and vane tests*); UNI and GeProDo are not read, because their
+  specifications are not public.
 * Datums other than SIRGAS 2000, WGS 84 and (from 1.12.1) ETRS89 (SAD 69, Córrego Alegre, DHDN) are refused:
   convert them first.
 * AGS4 text without accents loses the accents in descriptions; untick the option when the receiving program reads

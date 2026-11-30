@@ -3,7 +3,8 @@
 ## Para que serve
 
 O RockFace Suite descreve, fotografa, consulta e mede rochas sedimentares, da lâmina delgada ao banco de dados. São
-cinco programas que abrem o mesmo projeto e a mesma lâmina: o que um grava, os outros leem na hora.
+seis programas que abrem o mesmo projeto — cinco sobre a lâmina e o poço, e o Terra sobre o subsolo raso de uma obra: o
+que um grava, os outros leem na hora.
 
 | Programa | Para | Abre com |
 |---|---|---|
@@ -12,6 +13,7 @@ cinco programas que abrem o mesmo projeto e a mesma lâmina: o que um grava, os 
 | **RockFace Explorer** | consultas sobre uma coleção, o painel, grupos, figuras, apresentações, LAS, datação, evolução paragenética | Início → **Explorer** (Ctrl+Shift+E) ou `rockface-explorer` |
 | **RockFace Lab** | análise de imagens de uma lâmina: recorte, filtros, registro, segmentação, objetos, medidas | Início → **Lab** (Ctrl+Shift+L) ou `rockface-lab` |
 | **RockFace MC** | volumes de micro-CT, testemunhos inteiros e perfis de imagem de um poço | Início → **MC** (Ctrl+Shift+M) ou `rockface-mc` |
+| **RockFace Terra** | a investigação do subsolo raso de uma obra: sondagens, SPT, poços, ensaios de campo, seções, o modelo 3D, a terraplenagem | Início → **Terra** (Ctrl+Shift+T) ou `rockface-terra` |
 
 ## Antes de começar
 
@@ -24,7 +26,7 @@ cinco programas que abrem o mesmo projeto e a mesma lâmina: o que um grava, os 
 ### A página inicial
 
 1. Abra o **RockFace Petro**. A página inicial mostra **Novo projeto**, **Abrir projeto…**, **Conectar ao servidor** e
-   **Abrir o exemplo ilustrativo**, os projetos **Recentes** e os cinco programas de **A suíte RockFace**.
+   **Abrir o exemplo ilustrativo**, os projetos **Recentes** e os seis programas de **A suíte RockFace**.
 2. Escolha **Abrir o exemplo ilustrativo** para conhecer o programa. Ele grava um pequeno projeto com amostras
    inventadas (todos os nomes marcados ILLUSTRATIVE) e o abre.
 3. Ou arraste um arquivo `.rockface` para a janela, para abri-lo.
@@ -79,7 +81,7 @@ análises, pontos U-Pb e uma tabela estratigráfica. Serve para experimentar o R
 
 Um projeto é um arquivo `.rockface` (um banco SQLite) ou um banco num servidor PostgreSQL compartilhado por uma equipe
 (página [Trabalhar em equipe num servidor](server.md)). Cada imagem, ponto contado e análise pontual é guardado no sistema de coordenadas da sua lâmina
-(milímetros), nunca só em pixels da imagem, e por isso os cinco programas concordam sobre onde as coisas estão.
+(milímetros), nunca só em pixels da imagem, e por isso os programas concordam sobre onde as coisas estão.
 Arquivos gravados por uma versão mais antiga são atualizados ao abrir; um arquivo gravado por uma versão mais nova é
 recusado com uma mensagem.
 

@@ -1773,6 +1773,10 @@ body.lightbox-open {
   background: var(--surface-2);
 }
 
+.app-card.wide {          /* 2.0.0: six programs and the AI card — the last spans the row */
+  grid-column: 1 / -1;
+}
+
 .app-card.featured {
   border-color: color-mix(in srgb, var(--cyan) 55%, var(--line));
   box-shadow: 0 18px 50px light-dark(rgba(0, 32, 80, 0.08), rgba(0, 0, 0, 0.3));

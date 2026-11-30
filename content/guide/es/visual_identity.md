@@ -5,7 +5,7 @@
 RockFace puede mostrar sus ventanas en su propia identidad o en la identidad de la institución para la que se generó
 una edición: el logotipo de la institución en la parte superior de cada programa, sus colores en las pestañas, los
 iconos, los botones y las selecciones, el nombre de la edición en la barra de estado, y los logotipos de RockFace y de
-sus cinco programas en los colores de la edición. Las funciones, los proyectos y los archivos son los mismos en
+sus seis programas en los colores de la edición. Las funciones, los proyectos y los archivos son los mismos en
 cualquier identidad.
 
 ## Antes de empezar

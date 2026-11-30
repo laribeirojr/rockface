@@ -86,9 +86,8 @@ ex = prj.terra_example(seed=11)            # the ILLUSTRATIVE site of known trut
 ## Limits and common problems
 
 * The checks are questions, not refusals: the field record is the engineer's.
-* SPT logs, rotary runs, core boxes, borehole images, wells' construction drawings, the potentiometric map, sections
-  and the 3D model come in the next versions of Terra (1.6.0–1.11.0); this version keeps their data (tests,
-  construction) and reads and writes it in the exchange files.
+* The SPT log, the rock part, the wells, the sections and the 3D model have their own pages: see *RockFace Terra: the
+  SPT and the boring log* and the pages after it.
 * Coordinates in SAD 69 or Córrego Alegre need a datum shift: convert them to SIRGAS 2000 first.
 
 ## Coverage

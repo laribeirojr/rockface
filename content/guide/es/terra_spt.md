@@ -74,8 +74,8 @@ s.write_logs("perfiles", fmt="pdf")
 
 ## Límites y problemas comunes
 
-* El sondeo rotativo y el mixto debajo del SPT (maniobras, recuperación, RQD, clases de la ABGE 109) llegan en la
-  1.7.0; hasta entonces el perfil de un sondeo mixto muestra su parte en SPT.
+* La parte en roca de un sondeo mixto o rotativo (maniobras, recuperación, RQD, clases de la ABGE 109) se registra en
+  la pestaña **Roca** (*RockFace Terra: sondeos rotativos y mixtos*); el boletín SM o SR la muestra al lado del SPT.
 * Las tramas siguen las convenciones usuales del dibujo geológico; la NBR 13441 no es pública y no se reproduce.
 * El logotipo se dibuja solo en el PDF; el DXF deja el espacio.
 

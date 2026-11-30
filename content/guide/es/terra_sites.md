@@ -88,9 +88,8 @@ ex = prj.terra_example(seed=11)            # la obra ILUSTRATIVA de verdad conoc
 ## Límites y problemas comunes
 
 * Las verificaciones son preguntas, no rechazos: el registro de campo es del ingeniero.
-* El boletín SPT, las maniobras de la rotativa, las cajas, las imágenes de sondeo, el dibujo constructivo de los pozos,
-  el mapa piezométrico, las secciones y el modelo 3D llegan en las próximas versiones de Terra (1.6.0–1.11.0); esta
-  versión ya guarda sus datos (ensayos, construcción) y los lee y escribe en los archivos de intercambio.
+* El boletín SPT, la parte en roca, los pozos, las secciones y el modelo 3D tienen sus propias páginas: vea *RockFace
+  Terra: el SPT y el perfil del sondeo* y las siguientes.
 * Las coordenadas en SAD 69 o Córrego Alegre necesitan una transformación de datum: conviértalas antes a SIRGAS 2000.
 
 ## Cobertura

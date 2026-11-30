@@ -4,7 +4,7 @@
 
 RockFace can show its windows in its own identity or in the identity of the institution an edition was built for:
 the institution's logo at the top of every program, its colours on the tabs, icons, buttons and selections, the name
-of the edition in the status bar, and the logos of RockFace and its five programs in the edition's colours. The
+of the edition in the status bar, and the logos of RockFace and its six programs in the edition's colours. The
 functions, the projects and the files are the same in every identity.
 
 ## Before you start

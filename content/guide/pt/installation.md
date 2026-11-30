@@ -2,8 +2,8 @@
 
 ## Para que serve
 
-O RockFace Suite é instalado a partir de um arquivo por computador. Os cinco programas — Petro, Atlas, Explorer,
-Lab e MC — e a linha de comando `rockface` vêm juntos, com os modelos de IA (aplicá-los e treiná-los no processador) e a Mio.
+O RockFace Suite é instalado a partir de um arquivo por computador. Os seis programas — Petro, Atlas, Explorer,
+Lab, MC e Terra — e a linha de comando `rockface` vêm juntos, com os modelos de IA (aplicá-los e treiná-los no processador) e a Mio.
 A partir da 1.0.0 há uma só edição, com IA. A mesma
 instalação trabalha num arquivo de projeto e no banco de dados compartilhado da equipe (modo servidor).
 
@@ -51,7 +51,7 @@ instalação trabalha num arquivo de projeto e no banco de dados compartilhado d
 
 ```bash
 chmod +x RockFace-Suite-*-linux-x86_64.AppImage
-./RockFace-Suite-*-linux-x86_64.AppImage --install      # menu entries for the five programs, .rockface files
+./RockFace-Suite-*-linux-x86_64.AppImage --install      # menu entries for the six programs, .rockface files
 ```
 
 2. Ou extraia o `.tar.gz` e execute o instalador dele, que primeiro oferece instalar as bibliotecas do sistema de
