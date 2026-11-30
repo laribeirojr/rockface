@@ -3,8 +3,8 @@
 ## What it is for
 
 RockFace Suite describes, images, queries and measures sedimentary rocks, from the thin section to the database.
-It is six programs that open the same project — five on the thin section and the well, and Terra on the shallow
-subsurface of a site —, so what one writes the others read at once:
+It is seven programs that open the same project — five on the thin section and the well, Terra on the shallow
+subsurface of a site and Tempo on the history of a basin —, so what one writes the others read at once:
 
 | Program | For | Opens with |
 |---|---|---|
@@ -14,6 +14,7 @@ subsurface of a site —, so what one writes the others read at once:
 | **RockFace Lab** | image analysis of a section: crop, filters, registration, segmentation, objects, measurements | Home → **Lab** (Ctrl+Shift+L) or `rockface-lab` |
 | **RockFace MC** | micro-CT volumes, whole cores and image logs of a well | Home → **MC** (Ctrl+Shift+M) or `rockface-mc` |
 | **RockFace Terra** | the investigation of a site's shallow subsurface: borings, SPT, wells, field tests, sections, the 3-D model, earthworks | Home → **Terra** (Ctrl+Shift+T) or `rockface-terra` |
+| **RockFace Tempo** | basin modelling on the project's earth model: wells and tops, stratigraphy with ages, surfaces and maps, the basin model | Home → **Tempo** (Ctrl+Shift+B) or `rockface-tempo` |
 
 ## Before you start
 
@@ -26,7 +27,7 @@ subsurface of a site —, so what one writes the others read at once:
 ### The start page
 
 1. Open **RockFace Petro**. The start page shows **New project**, **Open project…**, **Connect to server** and
-   **Open the illustrative example**, the **Recent** projects, and the six programs of **The RockFace Suite**.
+   **Open the illustrative example**, the **Recent** projects, and the seven programs of **The RockFace Suite**.
 2. Choose **Open the illustrative example** to look around first. It writes a small project with invented samples
    (every name is marked ILLUSTRATIVE) and opens it.
 3. Or drag a `.rockface` file onto the window to open it.

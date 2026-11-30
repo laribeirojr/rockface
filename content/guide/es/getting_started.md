@@ -3,8 +3,8 @@
 ## Para qué sirve
 
 RockFace Suite describe, fotografía, consulta y mide rocas sedimentarias, de la lámina delgada a la base de datos. Son
-seis programas que abren el mismo proyecto — cinco sobre la lámina y el pozo, y Terra sobre el subsuelo somero de una
-obra —: lo que uno guarda, los otros lo leen al instante.
+siete programas que abren el mismo proyecto — cinco sobre la lámina y el pozo, Terra sobre el subsuelo somero de una
+obra y Tempo sobre la historia de una cuenca —: lo que uno guarda, los otros lo leen al instante.
 
 | Programa | Para | Se abre con |
 |---|---|---|
@@ -14,6 +14,7 @@ obra —: lo que uno guarda, los otros lo leen al instante.
 | **RockFace Lab** | análisis de imágenes de una lámina: recorte, filtros, registro, segmentación, objetos, medidas | Inicio → **Lab** (Ctrl+Shift+L) o `rockface-lab` |
 | **RockFace MC** | volúmenes de micro-CT, testigos enteros y perfiles de imagen de un pozo | Inicio → **MC** (Ctrl+Shift+M) o `rockface-mc` |
 | **RockFace Terra** | la investigación del subsuelo somero de una obra: sondeos, SPT, pozos, ensayos de campo, secciones, el modelo 3D, el movimiento de tierras | Inicio → **Terra** (Ctrl+Shift+T) o `rockface-terra` |
+| **RockFace Tempo** | el modelado de cuencas sobre el modelo de la tierra del proyecto: pozos y topes, estratigrafía con edades, superficies y mapas, el modelo de cuenca | Inicio → **Tempo** (Ctrl+Shift+B) o `rockface-tempo` |
 
 ## Antes de empezar
 
@@ -26,7 +27,7 @@ obra —: lo que uno guarda, los otros lo leen al instante.
 ### La página de inicio
 
 1. Abra **RockFace Petro**. La página de inicio muestra **Nuevo proyecto**, **Abrir proyecto…**, **Conectar al
-   servidor** y **Abrir el ejemplo ilustrativo**, los proyectos **Recientes** y los seis programas de **La suite
+   servidor** y **Abrir el ejemplo ilustrativo**, los proyectos **Recientes** y los siete programas de **La suite
    RockFace**.
 2. Elija **Abrir el ejemplo ilustrativo** para conocer el programa. Escribe un pequeño proyecto con muestras
    inventadas (todos los nombres marcados ILLUSTRATIVE) y lo abre.

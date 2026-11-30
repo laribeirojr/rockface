@@ -2,8 +2,8 @@
 
 ## What it is for
 
-RockFace Suite is installed from one file per computer. The six programs — Petro, Atlas, Explorer, Lab, MC and
-Terra — and the `rockface` command line come together, with the AI models (applying them and training them on the processor)
+RockFace Suite is installed from one file per computer. The seven programs — Petro, Atlas, Explorer, Lab, MC,
+Terra and Tempo — and the `rockface` command line come together, with the AI models (applying them and training them on the processor)
 and Mio. From 1.0.0 there is one edition, with AI. The same installation works on a project file and on the team's shared database (server mode).
 
 ## Before you start
@@ -51,7 +51,7 @@ and Mio. From 1.0.0 there is one edition, with AI. The same installation works o
 
 ```bash
 chmod +x RockFace-Suite-*-linux-x86_64.AppImage
-./RockFace-Suite-*-linux-x86_64.AppImage --install      # menu entries for the six programs, .rockface files
+./RockFace-Suite-*-linux-x86_64.AppImage --install      # menu entries for the seven programs, .rockface files
 ```
 
 2. Or extract the `.tar.gz` and run its installer, which first offers to install the system libraries that Qt

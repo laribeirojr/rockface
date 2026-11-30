@@ -3,8 +3,8 @@
 ## Para que serve
 
 O RockFace Suite descreve, fotografa, consulta e mede rochas sedimentares, da lâmina delgada ao banco de dados. São
-seis programas que abrem o mesmo projeto — cinco sobre a lâmina e o poço, e o Terra sobre o subsolo raso de uma obra: o
-que um grava, os outros leem na hora.
+sete programas que abrem o mesmo projeto — cinco sobre a lâmina e o poço, o Terra sobre o subsolo raso de uma obra e o
+Tempo sobre a história de uma bacia: o que um grava, os outros leem na hora.
 
 | Programa | Para | Abre com |
 |---|---|---|
@@ -14,6 +14,7 @@ que um grava, os outros leem na hora.
 | **RockFace Lab** | análise de imagens de uma lâmina: recorte, filtros, registro, segmentação, objetos, medidas | Início → **Lab** (Ctrl+Shift+L) ou `rockface-lab` |
 | **RockFace MC** | volumes de micro-CT, testemunhos inteiros e perfis de imagem de um poço | Início → **MC** (Ctrl+Shift+M) ou `rockface-mc` |
 | **RockFace Terra** | a investigação do subsolo raso de uma obra: sondagens, SPT, poços, ensaios de campo, seções, o modelo 3D, a terraplenagem | Início → **Terra** (Ctrl+Shift+T) ou `rockface-terra` |
+| **RockFace Tempo** | a modelagem de bacias sobre o modelo da terra do projeto: poços e topos, estratigrafia com idades, superfícies e mapas, o modelo de bacia | Início → **Tempo** (Ctrl+Shift+B) ou `rockface-tempo` |
 
 ## Antes de começar
 
@@ -26,7 +27,7 @@ que um grava, os outros leem na hora.
 ### A página inicial
 
 1. Abra o **RockFace Petro**. A página inicial mostra **Novo projeto**, **Abrir projeto…**, **Conectar ao servidor** e
-   **Abrir o exemplo ilustrativo**, os projetos **Recentes** e os seis programas de **A suíte RockFace**.
+   **Abrir o exemplo ilustrativo**, os projetos **Recentes** e os sete programas de **A suíte RockFace**.
 2. Escolha **Abrir o exemplo ilustrativo** para conhecer o programa. Ele grava um pequeno projeto com amostras
    inventadas (todos os nomes marcados ILLUSTRATIVE) e o abre.
 3. Ou arraste um arquivo `.rockface` para a janela, para abri-lo.

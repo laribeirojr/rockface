@@ -182,6 +182,19 @@
    ]
   },
   {
+   "key": "tempo",
+   "title": {
+    "en": "RockFace Tempo",
+    "pt": "RockFace Tempo",
+    "es": "RockFace Tempo"
+   },
+   "pages": [
+    "tempo_basics",
+    "tempo_surfaces",
+    "tempo_model"
+   ]
+  },
+  {
    "key": "ai",
    "title": {
     "en": "RockFace AI and Mio",

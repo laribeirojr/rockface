@@ -4,7 +4,7 @@
 
 O RockFace pode mostrar as janelas na sua própria identidade ou na identidade da instituição para a qual uma edição foi
 gerada: a logo da instituição no alto de cada programa, as suas cores nas abas, nos ícones, nos botões e nas seleções,
-o nome da edição na barra de status, e as logos do RockFace e dos seis programas nas cores da edição. As funções, os
+o nome da edição na barra de status, e as logos do RockFace e dos sete programas nas cores da edição. As funções, os
 projetos e os arquivos são os mesmos em qualquer identidade.
 
 ## Antes de começar
