@@ -197,7 +197,8 @@
     "tempo_pressure",
     "tempo_generation",
     "tempo_section2d",
-    "tempo_model3d"
+    "tempo_model3d",
+    "tempo_migration"
    ]
   },
   {
