@@ -138,8 +138,9 @@ print(prj.petroleum_properties(1000.0, 200.0, 30.0, 100.0)["api"])
 
 ## Limits and common problems
 
-* The petroleum rises vertically from the source to the carrier and moves instantly in it: seals between them,
-  their capacity, Darcy flow, invasion percolation, faults and biodegradation come in 2.9.0.
+* In the flow path method the petroleum rises vertically from the source to the carrier and moves instantly in it;
+  seals between them, invasion percolation and Darcy flow through the rocks, the seal's capacity, faults and
+  biodegradation are in *RockFace Tempo: migration through the rocks, seals, faults and biodegradation* (2.9.0).
 * The traps are found on the nodes: a closure smaller than the node spacing is missed; choose a finer spacing.
 * A crest on the edge of the model leaks; a structure that continues beyond the edge is not seen.
 * The default composition is an assumption; binary interaction coefficients are zero unless given; one surface stage.

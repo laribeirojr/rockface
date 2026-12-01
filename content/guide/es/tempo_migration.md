@@ -146,8 +146,10 @@ print(prj.petroleum_properties(1000.0, 200.0, 30.0, 100.0)["api"])
 
 ## Límites y problemas comunes
 
-* El petróleo sube en vertical de la generadora a la capa conductora y se mueve en ella al instante: los sellos entre
-  ambas, su capacidad, el flujo de Darcy, la percolación invasiva, las fallas y la biodegradación llegan en la 2.9.0.
+* En el método de la trayectoria de flujo el petróleo sube en vertical de la generadora a la capa conductora y se
+  mueve en ella al instante; los sellos entre ambas, la percolación invasiva y el flujo de Darcy por las rocas, la
+  capacidad del sello, las fallas y la biodegradación están en *RockFace Tempo: migración por las rocas, sellos, fallas
+  y biodegradación* (2.9.0).
 * Las trampas se buscan en los nodos: un cierre menor que el espaciado de los nodos se pierde; elija un espaciado
   menor.
 * Una cresta en el borde del modelo fuga; una estructura que sigue más allá del borde no se ve.

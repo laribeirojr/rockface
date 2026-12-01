@@ -143,8 +143,10 @@ print(prj.petroleum_properties(1000.0, 200.0, 30.0, 100.0)["api"])
 
 ## Limites e problemas comuns
 
-* O petróleo sobe na vertical da geradora ao carreador e se move nele instantaneamente: os selos entre os dois, a
-  capacidade deles, o fluxo de Darcy, a percolação invasiva, as falhas e a biodegradação vêm na 2.9.0.
+* No método da trajetória de fluxo o petróleo sobe na vertical da geradora ao carreador e se move nele
+  instantaneamente; os selos entre os dois, a percolação invasiva e o fluxo de Darcy pelas rochas, a capacidade do
+  selo, as falhas e a biodegradação estão em *RockFace Tempo: migração pelas rochas, selos, falhas e biodegradação*
+  (2.9.0).
 * As trapas são achadas nos nós: um fechamento menor que o espaçamento dos nós se perde; escolha um espaçamento menor.
 * Uma crista na borda do modelo vaza; uma estrutura que continua além da borda não é vista.
 * A composição padrão é uma suposição; os coeficientes de interação binária são zero se não forem dados; um estágio
