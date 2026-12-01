@@ -202,7 +202,9 @@
     "tempo_migration2",
     "tempo_geomech",
     "tempo_structure",
-    "tempo_facies"
+    "tempo_facies",
+    "tempo_risk",
+    "tempo_viewers"
    ]
   },
   {
