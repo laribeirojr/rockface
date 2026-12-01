@@ -195,7 +195,8 @@
     "tempo_burial",
     "tempo_thermal",
     "tempo_pressure",
-    "tempo_generation"
+    "tempo_generation",
+    "tempo_section2d"
    ]
   },
   {
