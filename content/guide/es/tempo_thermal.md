@@ -12,9 +12,10 @@ medidas en el pozo. La pestaña **Temperatura y madurez** ofrece:
 * la **temperatura de la interfaz sedimento–agua** a lo largo del tiempo;
 * la **conducción** transitoria del calor por la columna que se compacta de la historia de soterramiento, con los
   **valores térmicos de las litologías**;
-* la **reflectancia de vitrinita** por EASY%Ro, o por un modelo de reacciones paralelas propio;
-* los **datos de calibración** (temperaturas y reflectancias medidas), el desajuste y la **calibración del flujo de
-  calor**;
+* la **reflectancia de vitrinita** por EASY%Ro, Basin%Ro, Easy%RoV, la reflectancia del **bitumen sólido** por
+  Easy%RoB, o por un modelo de reacciones paralelas propio;
+* los **datos de calibración** (temperaturas y reflectancias medidas) — escritos, leídos de un CSV o tomados de las
+  **temperaturas públicas de pozos de Australia (OZTemp)** — el desajuste y la **calibración del flujo de calor**;
 * los gráficos: la historia de soterramiento con **isotermas** o con las **ventanas de madurez**, la temperatura y
   la reflectancia de hoy contra la profundidad con las medidas, el flujo de calor en el tiempo, la temperatura y la
   madurez de un horizonte en el tiempo y la subsidencia con el modelo de rift.
@@ -42,8 +43,12 @@ medidas en el pozo. La pestaña **Temperatura y madurez** ofrece:
 3. **Temperatura de la interfaz sedimento–agua**: una fila por edad con °C (una constante es una fila).
 4. **Datos de calibración**: una fila por medida — el **tipo** (temperatura o vitrinita), el **TVDSS** en metros,
    el **valor** y su **incertidumbre** (vacía: 5 °C para una temperatura, 10 % del valor para una reflectancia).
-   **Importar CSV…** lee un archivo con las columnas kind, depth_m, value y, si se quiere, sigma y note.
-5. **Guardar y calcular**. El resumen da el flujo de calor y la temperatura de la interfaz de hoy, la temperatura y
+   **Importar CSV…** lee un archivo con las columnas kind, depth_m, value y, si se quiere, sigma y note. **OZTemp…**
+   lee el archivo público de temperaturas de Geoscience Australia (vea *Temperaturas públicas de pozos* abajo),
+   pregunta el pozo y añade sus temperaturas; las filas que añadió antes se reemplazan. Deje el puntero sobre una
+   fila para ver de dónde vino.
+5. **Modelo de reflectancia**: EASY%Ro, Basin%Ro, Easy%RoV o Easy%RoB (bitumen sólido); un modelo propio ingresado
+   desde un script aparece como *La cinética propia del modelo*. Luego **Guardar y calcular**. El resumen da el flujo de calor y la temperatura de la interfaz de hoy, la temperatura y
    el %Ro de cada horizonte y, para cada tipo de medida, el número de puntos, la diferencia media (modelo menos
    medida) y su raíz media cuadrática.
 6. **Calibrar el flujo de calor**, **por su factor** o **por la β del rift**: el valor que hace mínimo el desajuste
@@ -78,6 +83,30 @@ medidas en el pozo. La pestaña **Temperatura y madurez** ofrece:
   A = 10¹³ s⁻¹ y energías de activación de 34 a 72 kcal/mol, cuyos pesos suman 0,85; la conversión F da
   %Ro = exp(−1,6 + 3,7·F), de 0,20 % (fresca) a 4,69 %. Un modelo propio (otro factor de frecuencia, energías, pesos
   y ley de Ro, con su fuente) se integra igual, desde un script.
+* **Los otros modelos de reflectancia**, integrados igual:
+  * **Basin%Ro** (Nielsen, Clausen & McGregor 2017, Basin Research 29 (Suppl. 1): 515–536, tabla 3), calibrado con
+    reflectancias de pozos profundos y datos de laboratorio: A = exp(60,9856) por Ma (unos 9,7 × 10¹² s⁻¹), veinte
+    energías de 34 a 72 kcal/mol cuyos pesos suman 0,9215, y %Ro = 0,2104·exp(3,7·F). Lee como EASY%Ro en el rango
+    inmaduro y más bajo en la ventana de petróleo, hasta unos 0,35 %Ro, lo que lleva la ventana de petróleo más
+    abajo.
+  * **Easy%RoV** (Burnham 2019, Organic Geochemistry 131: 50–59, tabla 4), la recalibración de Burnham para la
+    vitrinita: A = 2 × 10¹⁵ s⁻¹, diecinueve energías de 40 a 76 kcal/mol (pesos 0,91), %Ro = 0,223·exp(3,7·F);
+    alcanza reflectancias más altas en la ventana de gas.
+  * **Easy%RoB** (Burnham 2019, tabla 4), para la reflectancia del **bitumen sólido**: A = 2 × 10¹⁴ s⁻¹, dieciséis
+    energías de 42 a 72 kcal/mol (pesos 1,00), %Ro = 0,150·exp(3,7·F). El bitumen sólido refleja menos que la
+    vitrinita mientras es inmaduro y la alcanza en la ventana de petróleo; úselo cuando las medidas son de bitumen,
+    en rocas sin vitrinita.
+* **Temperaturas públicas de pozos (OZTemp).** El OZTemp Well Temperature Data de Geoscience Australia (Holgate &
+  Gerner; https://pid.geoscience.gov.au/dataset/ga/70604; © Commonwealth of Australia (Geoscience Australia) 2010,
+  publicado bajo la licencia Creative Commons Attribution 3.0 Australia, CC BY 3.0 AU) tiene unos 17 000 registros
+  abiertos de temperatura y gradiente de unos 5500 pozos australianos. Descargue el ZIP de esa página y elija su
+  `OZTemp_data.csv`. Cada temperatura se vuelve una fila de calibración: el TVDSS es la profundidad bajo el terreno o
+  el fondo marino menos la elevación (negativa en el mar, el fondo marino); cuando esa profundidad falta, la
+  profundidad perforada se toma de la mesa rotaria, menos la altura de la mesa y la lámina de agua, y la nota lo
+  dice. La incertidumbre viene del tipo de medida: 2 °C para perfiles de temperatura, 3 °C para pruebas de formación
+  y extrapolaciones de Horner, 5 °C para temperaturas de fondo de pozo declaradas corregidas y 8 °C para las no
+  corregidas, que leen bajo; la nota de cada fila da el pozo y el método. El crédito de arriba acompaña cualquier uso
+  de los datos.
 * **Las ventanas** (Peters & Cassa 1994): inmaduro por debajo de 0,6 %Ro, petróleo temprano 0,6–0,65, pico del
   petróleo 0,65–0,9, petróleo tardío 0,9–1,35, gas por encima.
 * **El desajuste y la calibración.** Cada medida se compara con el modelo de hoy a su profundidad; las temperaturas
@@ -96,6 +125,13 @@ medidas en el pozo. La pestaña **Temperatura y madurez** ofrece:
 * **EASY%Ro** frente a un solucionador de EDO adaptativo independiente de las mismas reacciones (a 0,0001 %Ro) y
   frente a la forma cerrada a temperatura constante; la ventana de petróleo (0,6 %Ro) cerca de 100 °C a 1,5 °C/Ma,
   como se espera.
+* **Basin%Ro** contra las afirmaciones de su artículo, a 2,8 °C/Ma desde 20 °C: a menos de 0,015 %Ro de EASY%Ro por
+  debajo de 0,44 %Ro, EASY%Ro hasta 0,35 %Ro más alto en la ventana de petróleo (el artículo: "hasta 0,35") y las
+  curvas cruzándose cerca de 1,8 %Ro (el artículo: unos 1,7). Los pesos de Basin%Ro, Easy%RoV y Easy%RoB suman sus
+  publicados 0,9215, 0,91 y 1,00.
+* **OZTemp**: un extracto de cuatro pozos del archivo real (con su crédito) se lee en las pruebas: las profundidades
+  en el mar se miden desde el fondo marino, cada fila tiene su incertidumbre y su nota, y una segunda importación
+  reemplaza la primera.
 * **El rift**: el flujo de calor antes del rift y mucho después vale 33,5 mW/m²; la subsidencia térmica es igual a
   su fórmula; una β de 2,7 se halla de vuelta desde su propia subsidencia.
 * **La cuenca ILUSTRATIVA**: sus medidas se tomaron de un flujo de calor conocido (factor 1) con errores de 3 °C y
@@ -122,6 +158,10 @@ print(m.fit_rift())                           # β desde la subsidencia
 m.write_plot("isotermas.pdf", kind="burial_temperature")
 m.write_plot("madurez.svg", kind="maturity", lang="es")
 m.write_thermal_csv("termica.csv")
+print(prj.reflectance_models())               # easy, basin, easy_v, easy_b con sus fuentes
+m.set_thermal(vr_model="basin")               # Basin%Ro (Nielsen et al. 2017)
+print(prj.oztemp_wells("OZTemp_data.csv", near=(-38.4, 141.6, 50)))   # pozos a menos de 50 km
+m.use_oztemp("OZTemp_data.csv", "Portland 10", uncorrected=False)    # sin las BHT no corregidas
 ```
 
 ## Límites y problemas comunes
@@ -132,8 +172,11 @@ m.write_thermal_csv("termica.csv")
   efecto de manta de la sedimentación rápida actúa solo dentro de los sedimentos.
 * La conductividad del agua y las capacidades caloríficas no cambian con la temperatura; la conductividad del
   sólido sí.
-* Solo EASY%Ro viene de fábrica. Las recalibraciones posteriores (como Burnham 2019) entran como modelo propio,
-  desde un script, con sus valores publicados a mano.
+* Cuatro modelos de reflectancia vienen de fábrica; otros (como Easy%RoDL) entran como modelo propio, desde un
+  script.
+* Las temperaturas de fondo de pozo no corregidas de OZTemp leen bajo, y algunas de sus profundidades vienen de la
+  mesa rotaria: deje fuera las no corregidas (desde un script, `uncorrected=False`) o corríjalas antes con el gráfico
+  de Horner, y revise las profundidades de las filas cuya nota lo dice.
 * Un punto de calibración por debajo de la celda más profunda o por encima del fondo marino queda fuera y se cuenta
   en un aviso.
 
@@ -141,5 +184,6 @@ m.write_thermal_csv("termica.csv")
 
 COVERAGE PMB2 (propiedades térmicas de las litologías), PMC3 (flujo de calor en el tiempo: constante, tendencias,
 mapas), PMC4 (modelo cortical de un rift), PMC5 (temperatura de la interfaz sedimento–agua), PMC6 (conducción
-transitoria), PMD1 (datos de calibración con estadística), PMD2 (EASY%Ro), PMD3 en parte (otros modelos de vitrinita,
-introducidos por el usuario), PMD4 (calibración del flujo de calor) — RockFace Tempo 2.3.0.
+transitoria), PMD1 (datos de calibración con estadística), PMD2 (EASY%Ro), PMD3 (otros modelos de vitrinita: Basin%Ro,
+Easy%RoV, Easy%RoB y modelos introducidos por el usuario, 2.14.1), PMD4 (calibración del flujo de calor) — RockFace
+Tempo 2.3.0 y 2.14.1.

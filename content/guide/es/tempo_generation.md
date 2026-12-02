@@ -80,8 +80,14 @@ ella. Ofrece:
   Sweeney 1989, según la tabla 3 del artículo 98004 de AAPG Search and Discovery); **Tipo II-S, Monterey** y **Tipo
   II-S, Kirkuk** — A = 1,5·10¹⁴ 1/s con distribuciones discretas de 40 a 60 kcal/mol (Tissot, Pelet & Ungerer 1987, en
   la misma tabla); **Tipo I, genérico** y **Tipo II, genérico** (Burnham, Lawrence Livermore National Laboratory, OSTI
-  10185623). Otros conjuntos publicados — las organofacies de Pepper & Corvi (1995), por ejemplo — se ingresan en el
-  editor con su fuente.
+  10185623); y las **organofacies de Pepper & Corvi** (1995, parte I, Marine and Petroleum Geology 12(3): 291–319,
+  tablas 3, 4 y 6), cada una con un componente de petróleo y uno de gas como una distribución gaussiana de energías
+  con un solo A, y la fracción de gas G° típica de la organofacies: **A** (marina, silícea o carbonática; petróleo
+  A = 2,13·10¹³ 1/s, media 206,4 kJ/mol, σ 8,2; gas 0,17), **B** (marina, siliciclástica; 8,14·10¹³, 215,2, 8,3; gas
+  0,17), **C** (lacustre; 2,44·10¹⁴, 221,4, 3,9; gas 0,13), **D/E** (terrígena, cerosa; 4,97·10¹⁴, 228,2, 7,9; gas
+  0,23) y **F** (terrígena, pobre en ceras; 1,23·10¹⁷, 259,1, 6,6; gas 0,44). Los autores consideran poco confiable la
+  cinética de gas de D/E, así que D/E usa la cinética de gas de F, como ellos recomiendan. Otros conjuntos publicados
+  se ingresan en el editor con su fuente.
 
 ## Qué se verificó
 
@@ -97,6 +103,9 @@ ella. Ofrece:
 * **Orden de las cinéticas** a una tasa de calentamiento geológica de 2 °C/Ma: los querógenos tipo II-S, ricos en
   azufre, convierten primero (la mitad hacia 110 °C), el tipo II cerca de 130 °C y el tipo I al final (hacia 142 °C),
   como describe la literatura.
+* **Las organofacies de Pepper & Corvi** contra las ventanas de su tabla 5 (de 10 a 90 % convertido a 2 °C/Ma):
+  petróleo A 95–135 °C, B 105–145, C 120–140, D/E 120–160, F 145–175; gas A 105–155, B 140–210, C 135–170, D/E y F
+  175–220. Todos los límites se cumplen a menos de 5 °C, salvo el final del gas de C (178 °C contra 170).
 * **La cuenca ILLUSTRATIVE**: su roca generadora, depositada sobre un rift caliente, empieza a expulsar a 122 Ma cerca
   de 86 °C, tiene su mayor tasa de expulsión a 120 Ma y está convertida en un 40 % hoy, con un 72 % de su petróleo
   expulsado; su COT baja de 4 a 3,5 % y su IH de 500 a unos 340.
@@ -110,6 +119,7 @@ s = gh.source("Base Salt")
 print(s.tr[-1], s.onset, s.peak, s.toc_now, s.hi_now)
 print({k: v[-1] for k, v in s.masses.items()})             # kg/m² hoy
 print(prj.kinetics())                                      # la biblioteca con sus fuentes
+print(prj.kinetics_model("pepper_corvi_b")["components"][0]["A"])   # organofacies B, petróleo
 prj.save_kinetics({"name": "ILLUSTRATIVE gaussian", "source": "ILLUSTRATIVE",
                    "components": [{"phase": "oil", "A": 1e14, "mean": 52.0, "sigma": 2.0}]})
 m.set_generation(sources={"Base Salt": {"toc": 4.0, "hi": 500.0, "kinetics": "ILLUSTRATIVE gaussian"}},
@@ -136,4 +146,4 @@ m.write_generation_csv("generacion.csv")
 COVERAGE PME1 (rocas generadoras: contenido orgánico, calidad y cinética), PME2 (una base de cinéticas de reacción;
 cinéticas de dos componentes), PME3 (cinéticas multicomponente), PME4 (tasa de transformación, generación e inicio de
 la expulsión), PME5 (adsorción en la roca generadora y expulsión), PME6 (editor de cinéticas y componentes) — RockFace
-Tempo 2.5.0.
+Tempo 2.5.0; las organofacies de Pepper & Corvi en la 2.14.1.

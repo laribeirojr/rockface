@@ -77,8 +77,14 @@ It gives you:
   1989, as tabulated in AAPG Search and Discovery article 98004, table 3); **Type II-S, Monterey** and **Type II-S,
   Kirkuk** — A = 1.5·10¹⁴ 1/s with discrete distributions from 40 to 60 kcal/mol (Tissot, Pelet & Ungerer 1987, in
   the same table); **Type I, generic** and **Type II, generic** (Burnham, Lawrence Livermore National Laboratory,
-  OSTI 10185623). Other published sets — the organofacies of Pepper & Corvi (1995), for instance — are entered in the
-  editor with their source.
+  OSTI 10185623); and the **organofacies of Pepper & Corvi** (1995, Part I, Marine and Petroleum Geology 12(3):
+  291–319, tables 3, 4 and 6), each with an oil and a gas component as a Gaussian distribution of energies with one
+  A, and the share of gas G° typical of the organofacies: **A** (marine, siliceous or carbonate; oil A = 2.13·10¹³
+  1/s, mean 206.4 kJ/mol, σ 8.2; gas 0.17), **B** (marine, siliciclastic; 8.14·10¹³, 215.2, 8.3; gas 0.17), **C**
+  (lacustrine; 2.44·10¹⁴, 221.4, 3.9; gas 0.13), **D/E** (terrigenous, waxy; 4.97·10¹⁴, 228.2, 7.9; gas 0.23) and
+  **F** (terrigenous, wax-poor; 1.23·10¹⁷, 259.1, 6.6; gas 0.44). The authors call the gas kinetics of D/E
+  unreliable, so D/E uses the gas kinetics of F, as they advise. Other published sets are entered in the editor with
+  their source.
 
 ## What was checked
 
@@ -91,6 +97,9 @@ It gives you:
 * **Cracking in a closed system** at constant temperature follows exp(−k·t), with half of the cracked oil as gas.
 * **Order of the kinetics** at a geological heating rate of 2 °C/Ma: the sulphur-rich type II-S kerogens convert first
   (half at about 110 °C), the type II near 130 °C and the type I last (about 142 °C), as the literature describes.
+* **The organofacies of Pepper & Corvi** against the windows of their table 5 (10 to 90 % converted at 2 °C/Ma):
+  oil A 95–135 °C, B 105–145, C 120–140, D/E 120–160, F 145–175; gas A 105–155, B 140–210, C 135–170, D/E and F
+  175–220. Every limit is met within 5 °C, except the end of C's gas (178 °C against 170).
 * **The ILLUSTRATIVE basin**: its source rock, laid down on a hot rift, begins to expel at 122 Ma near 86 °C, has its
   highest expulsion rate at 120 Ma and is about 40 % converted today, with about 72 % of its oil expelled; its TOC
   falls from 4 to 3.5 % and its HI from 500 to about 340.
@@ -104,6 +113,7 @@ s = gh.source("Base Salt")
 print(s.tr[-1], s.onset, s.peak, s.toc_now, s.hi_now)
 print({k: v[-1] for k, v in s.masses.items()})             # kg/m² today
 print(prj.kinetics())                                      # the library with sources
+print(prj.kinetics_model("pepper_corvi_b")["components"][0]["A"])   # organofacies B, oil
 prj.save_kinetics({"name": "ILLUSTRATIVE gaussian", "source": "ILLUSTRATIVE",
                    "components": [{"phase": "oil", "A": 1e14, "mean": 52.0, "sigma": 2.0}]})
 m.set_generation(sources={"Base Salt": {"toc": 4.0, "hi": 500.0, "kinetics": "ILLUSTRATIVE gaussian"}},
@@ -130,4 +140,4 @@ m.write_generation_csv("generation.csv")
 COVERAGE PME1 (source rocks: organic content, quality and kinetics), PME2 (a database of reaction kinetics;
 two-component kinetics), PME3 (multicomponent kinetics), PME4 (transformation ratio, generation and the onset of
 expulsion), PME5 (adsorption in the source rock and expulsion), PME6 (kinetics and component editor) — RockFace Tempo
-2.5.0.
+2.5.0; the organofacies of Pepper & Corvi in 2.14.1.

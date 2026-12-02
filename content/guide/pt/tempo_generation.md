@@ -76,9 +76,15 @@ hoje, e diz **quando** a rocha começou a liberar petróleo, **quanto** gerou e 
   A = 1,015·10¹² 1/s e 54 kcal/mol, metade para gás (Lawrence Livermore National Laboratory, Burnham & Sweeney 1989,
   conforme a tabela 3 do artigo 98004 do AAPG Search and Discovery); **Tipo II-S, Monterey** e **Tipo II-S, Kirkuk** —
   A = 1,5·10¹⁴ 1/s com distribuições discretas de 40 a 60 kcal/mol (Tissot, Pelet & Ungerer 1987, na mesma tabela);
-  **Tipo I, genérico** e **Tipo II, genérico** (Burnham, Lawrence Livermore National Laboratory, OSTI 10185623).
-  Outros conjuntos publicados — as organofácies de Pepper & Corvi (1995), por exemplo — entram pelo editor com a sua
-  fonte.
+  **Tipo I, genérico** e **Tipo II, genérico** (Burnham, Lawrence Livermore National Laboratory, OSTI 10185623); e
+  as **organofácies de Pepper & Corvi** (1995, parte I, Marine and Petroleum Geology 12(3): 291–319, tabelas 3, 4 e
+  6), cada uma com um componente de óleo e um de gás como uma distribuição gaussiana de energias com um só A, e a
+  fração de gás G° típica da organofácies: **A** (marinha, silicosa ou carbonática; óleo A = 2,13·10¹³ 1/s, média
+  206,4 kJ/mol, σ 8,2; gás 0,17), **B** (marinha, siliciclástica; 8,14·10¹³, 215,2, 8,3; gás 0,17), **C**
+  (lacustre; 2,44·10¹⁴, 221,4, 3,9; gás 0,13), **D/E** (terrígena, cerosa; 4,97·10¹⁴, 228,2, 7,9; gás 0,23) e **F**
+  (terrígena, pobre em ceras; 1,23·10¹⁷, 259,1, 6,6; gás 0,44). Os autores consideram a cinética de gás da D/E pouco
+  confiável, então a D/E usa a cinética de gás da F, como eles recomendam. Outros conjuntos publicados entram pelo
+  editor com a sua fonte.
 
 ## O que foi verificado
 
@@ -92,6 +98,9 @@ hoje, e diz **quando** a rocha começou a liberar petróleo, **quanto** gerou e 
 * **Ordem das cinéticas** a uma taxa de aquecimento geológica de 2 °C/Ma: os querogênios tipo II-S, ricos em enxofre,
   convertem primeiro (metade a cerca de 110 °C), o tipo II perto de 130 °C e o tipo I por último (cerca de 142 °C),
   como descreve a literatura.
+* **As organofácies de Pepper & Corvi** contra as janelas da sua tabela 5 (de 10 a 90 % convertido a 2 °C/Ma): óleo
+  A 95–135 °C, B 105–145, C 120–140, D/E 120–160, F 145–175; gás A 105–155, B 140–210, C 135–170, D/E e F 175–220.
+  Todos os limites são atingidos a menos de 5 °C, exceto o fim do gás da C (178 °C contra 170).
 * **A bacia ILLUSTRATIVE**: a sua rocha geradora, depositada sobre um rifte quente, começa a expulsar a 122 Ma perto de
   86 °C, tem a maior taxa de expulsão a 120 Ma e está cerca de 40 % convertida hoje, com cerca de 72 % do seu óleo
   expulso; o COT cai de 4 para 3,5 % e o IH de 500 para cerca de 340.
@@ -105,6 +114,7 @@ s = gh.source("Base Salt")
 print(s.tr[-1], s.onset, s.peak, s.toc_now, s.hi_now)
 print({k: v[-1] for k, v in s.masses.items()})             # kg/m² hoje
 print(prj.kinetics())                                      # a biblioteca com as fontes
+print(prj.kinetics_model("pepper_corvi_b")["components"][0]["A"])   # organofácies B, óleo
 prj.save_kinetics({"name": "ILLUSTRATIVE gaussian", "source": "ILLUSTRATIVE",
                    "components": [{"phase": "oil", "A": 1e14, "mean": 52.0, "sigma": 2.0}]})
 m.set_generation(sources={"Base Salt": {"toc": 4.0, "hi": 500.0, "kinetics": "ILLUSTRATIVE gaussian"}},
@@ -131,4 +141,4 @@ m.write_generation_csv("geracao.csv")
 COVERAGE PME1 (rochas geradoras: conteúdo orgânico, qualidade e cinética), PME2 (um banco de cinéticas de reação;
 cinéticas de dois componentes), PME3 (cinéticas multicomponentes), PME4 (taxa de transformação, geração e início da
 expulsão), PME5 (adsorção na rocha geradora e expulsão), PME6 (editor de cinéticas e componentes) — RockFace Tempo
-2.5.0.
+2.5.0; as organofácies de Pepper & Corvi na 2.14.1.
