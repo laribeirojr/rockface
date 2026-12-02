@@ -14,7 +14,7 @@ obra y Tempo sobre la historia de una cuenca —: lo que uno guarda, los otros l
 | **RockFace Lab** | análisis de imágenes de una lámina: recorte, filtros, registro, segmentación, objetos, medidas | Inicio → **Lab** (Ctrl+Shift+L) o `rockface-lab` |
 | **RockFace MC** | volúmenes de micro-CT, testigos enteros y perfiles de imagen de un pozo | Inicio → **MC** (Ctrl+Shift+M) o `rockface-mc` |
 | **RockFace Terra** | la investigación del subsuelo somero de una obra: sondeos, SPT, pozos, ensayos de campo, secciones, el modelo 3D, el movimiento de tierras | Inicio → **Terra** (Ctrl+Shift+T) o `rockface-terra` |
-| **RockFace Tempo** | el modelado de cuencas sobre el modelo de la tierra del proyecto: pozos y topes, estratigrafía con edades, superficies y mapas, el modelo de cuenca | Inicio → **Tempo** (Ctrl+Shift+B) o `rockface-tempo` |
+| **RockFace Tempo** | el modelado de cuencas y sistemas petrolíferos sobre el modelo de la tierra del proyecto: soterramiento, temperatura y madurez, presión, generación y expulsión en 1D, 2D y 3D, migración y acumulaciones, módulos especiales, incertidumbre y riesgo, calibración por láminas delgadas, termocronología y pirólisis | Inicio → **Tempo** (Ctrl+Shift+B) o `rockface-tempo` |
 
 ## Antes de empezar
 

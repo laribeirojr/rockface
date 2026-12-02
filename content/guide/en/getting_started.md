@@ -14,7 +14,7 @@ subsurface of a site and Tempo on the history of a basin —, so what one writes
 | **RockFace Lab** | image analysis of a section: crop, filters, registration, segmentation, objects, measurements | Home → **Lab** (Ctrl+Shift+L) or `rockface-lab` |
 | **RockFace MC** | micro-CT volumes, whole cores and image logs of a well | Home → **MC** (Ctrl+Shift+M) or `rockface-mc` |
 | **RockFace Terra** | the investigation of a site's shallow subsurface: borings, SPT, wells, field tests, sections, the 3-D model, earthworks | Home → **Terra** (Ctrl+Shift+T) or `rockface-terra` |
-| **RockFace Tempo** | basin modelling on the project's earth model: wells and tops, stratigraphy with ages, surfaces and maps, the basin model | Home → **Tempo** (Ctrl+Shift+B) or `rockface-tempo` |
+| **RockFace Tempo** | basin and petroleum systems modelling on the project's earth model: burial, temperature and maturity, pressure, generation and expulsion in 1D, 2D and 3D, migration and accumulations, special modules, uncertainty and risk, calibration by thin sections, thermochronology and pyrolysis | Home → **Tempo** (Ctrl+Shift+B) or `rockface-tempo` |
 
 ## Before you start
 

@@ -14,7 +14,7 @@ Tempo sobre a história de uma bacia: o que um grava, os outros leem na hora.
 | **RockFace Lab** | análise de imagens de uma lâmina: recorte, filtros, registro, segmentação, objetos, medidas | Início → **Lab** (Ctrl+Shift+L) ou `rockface-lab` |
 | **RockFace MC** | volumes de micro-CT, testemunhos inteiros e perfis de imagem de um poço | Início → **MC** (Ctrl+Shift+M) ou `rockface-mc` |
 | **RockFace Terra** | a investigação do subsolo raso de uma obra: sondagens, SPT, poços, ensaios de campo, seções, o modelo 3D, a terraplenagem | Início → **Terra** (Ctrl+Shift+T) ou `rockface-terra` |
-| **RockFace Tempo** | a modelagem de bacias sobre o modelo da terra do projeto: poços e topos, estratigrafia com idades, superfícies e mapas, o modelo de bacia | Início → **Tempo** (Ctrl+Shift+B) ou `rockface-tempo` |
+| **RockFace Tempo** | a modelagem de bacias e sistemas petrolíferos sobre o modelo da terra do projeto: soterramento, temperatura e maturação, pressão, geração e expulsão em 1D, 2D e 3D, migração e acumulações, módulos especiais, incerteza e risco, calibração pelas lâminas, pela termocronologia e pela pirólise | Início → **Tempo** (Ctrl+Shift+B) ou `rockface-tempo` |
 
 ## Antes de começar
 
