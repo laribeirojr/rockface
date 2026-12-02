@@ -18,11 +18,14 @@ requests belong to its sample.").
 1. Open the **Analyses** tab. Its heading names the sample.
 2. **Add analysis…**
 3. Choose the **Analysis**: conventional petrophysics, special petrophysics, XRD (whole rock or clay fraction), SEM
-   (secondary or backscattered electrons), stable isotopes (C, O), strontium isotopes, chemistry or
-   biostratigraphy.
+   (secondary or backscattered electrons), stable isotopes (C, O), strontium isotopes, chemistry,
+   biostratigraphy or, from 2.12.0, clumped isotopes (Δ47).
 4. Fill in the **Laboratory**, the **Date (yyyy-mm-dd)** and the results. The fields follow the kind:
    * conventional petrophysics — **Porosity** (%), **Permeability** (mD), **Grain density** (g/cm³);
    * stable isotopes — **δ13C** and **δ18O** (‰ VPDB); strontium — **87Sr/86Sr**;
+   * clumped isotopes — **Δ47** (‰ I-CDES) and, if the laboratory gives it, **Temperature from Δ47** (°C), with the
+     **Phase measured (constituent)**, which RockFace Tempo pairs with the dated cements (*RockFace Tempo: from the
+     thin section to the basin*; the fluid inclusions are spot analyses of RockFace Atlas);
    * XRD — a table of **Mineral** and **%** (**Add row**, **Remove row**);
    * chemistry — a table of **Element or compound**, **Value** and **Unit**;
    * special petrophysics — the **Method**; biostratigraphy — **Biozone**, **Age** and **Fossils**;

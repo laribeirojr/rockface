@@ -19,11 +19,14 @@ análisis y solicitudes pertenecen a su muestra.").
 1. Abra la pestaña **Análisis**. Su título nombra la muestra.
 2. **Añadir análisis…**
 3. Elija el **Análisis**: petrofísica convencional, petrofísica especial, DRX (roca total o fracción arcilla), MEB
-   (electrones secundarios o retrodispersados), isótopos estables (C, O), isótopos de estroncio, química o
-   bioestratigrafía.
+   (electrones secundarios o retrodispersados), isótopos estables (C, O), isótopos de estroncio, química,
+   bioestratigrafía o, desde la 2.12.0, isótopos agrupados (Δ47).
 4. Complete el **Laboratorio**, la **Fecha (aaaa-mm-dd)** y los resultados. Los campos siguen el tipo:
    * petrofísica convencional — **Porosidad** (%), **Permeabilidad** (mD), **Densidad de grano** (g/cm³);
    * isótopos estables — **δ13C** y **δ18O** (‰ VPDB); estroncio — **87Sr/86Sr**;
+   * isótopos agrupados — **Δ47** (‰ I-CDES) y, si el laboratorio la da, **Temperatura por Δ47** (°C), con la **Fase
+     medida (constituyente)**, que RockFace Tempo une a los cementos datados (*RockFace Tempo: de la lámina a la
+     cuenca*; las inclusiones fluidas son análisis puntuales de RockFace Atlas);
    * DRX — una tabla de **Mineral** y **%** (**Añadir fila**, **Quitar fila**);
    * química — una tabla de **Elemento o compuesto**, **Valor** y **Unidad**;
    * petrofísica especial — el **Método**; bioestratigrafía — **Biozona**, **Edad** y **Fósiles**;
