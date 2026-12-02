@@ -19,13 +19,19 @@ solicitações pertencem à sua amostra.").
 2. **Adicionar análise…**
 3. Escolha a **Análise**: petrofísica convencional, petrofísica especial, DRX (rocha total ou fração argila), MEV
    (elétrons secundários ou retroespalhados), isótopos estáveis (C, O), isótopos de estrôncio, química,
-   bioestratigrafia ou, desde a 2.12.0, isótopos agrupados (Δ47).
+   bioestratigrafia ou, desde a 2.12.0, isótopos agrupados (Δ47) e, desde a 2.13.0, traços de fissão em apatita e
+   (U-Th)/He em apatita.
 4. Preencha o **Laboratório**, a **Data (aaaa-mm-dd)** e os resultados. Os campos seguem o tipo:
    * petrofísica convencional — **Porosidade** (%), **Permeabilidade** (mD), **Densidade de grão** (g/cm³);
    * isótopos estáveis — **δ13C** e **δ18O** (‰ VPDB); estrôncio — **87Sr/86Sr**;
    * isótopos agrupados — **Δ47** (‰ I-CDES) e, se o laboratório a der, **Temperatura por Δ47** (°C), com a **Fase
      medida (constituinte)**, que o RockFace Tempo liga aos cimentos datados (*RockFace Tempo: da lâmina à bacia*; as
      inclusões fluidas são análises pontuais do RockFace Atlas);
+   * traços de fissão em apatita — **Idade central** e seu 1σ (Ma), o **Comprimento médio, projetado no eixo c (MTL)**
+     e seu **Desvio-padrão dos comprimentos** (µm), **Dpar** (µm), os números de **Grãos contados** e **Comprimentos medidos**, e uma
+     tabela dos comprimentos (µm, projetados no eixo c); (U-Th)/He em apatita — uma tabela dos grãos: **Grão**,
+     **Idade** (corrigida da ejeção α) e seu **1σ** (Ma), **U**, **Th** ou **eU** (ppm), **Raio da esfera** (µm) e
+     **Ft**. O RockFace Tempo compara os dois com sua história térmica (*RockFace Tempo: termocronologia*);
    * DRX — uma tabela de **Mineral** e **%** (**Adicionar linha**, **Remover linha**);
    * química — uma tabela de **Elemento ou composto**, **Valor** e **Unidade**;
    * petrofísica especial — o **Método**; bioestratigrafia — **Biozona**, **Idade** e **Fósseis**;

@@ -205,7 +205,8 @@
     "tempo_facies",
     "tempo_risk",
     "tempo_viewers",
-    "tempo_petro"
+    "tempo_petro",
+    "tempo_thermochron"
    ]
   },
   {
